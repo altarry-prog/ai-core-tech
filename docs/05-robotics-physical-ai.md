@@ -1,0 +1,53 @@
+# 로봇·피지컬 AI
+
+> 피지컬 AI: 화면 속이 아니라 현실 세계에서 몸(로봇)을 움직여 일하는 AI
+
+## 1. Gemini Robotics 2 (Google DeepMind, 2026.7.30)
+
+휴머노이드 로봇의 **발끝부터 손끝까지 몸 전체**를 조율하는 첫 모델 묶음으로 소개됐습니다. 이전 1.5판은 상체만 움직여 탁자 위 작업을 했습니다.
+
+| 모델 | 역할 |
+|---|---|
+| Gemini Robotics 2 | VLA(시각-언어-행동) 모델. 보고 들은 것을 모터 명령으로 바꿈. 걷기, 쪼그려 앉기, 뻗기 |
+| Gemini Robotics ER 2 | '몸으로 추론하는' 두뇌. 지시를 단계로 나누고 진행을 추적하며 여러 로봇의 협업을 조율 |
+| Gemini Robotics On-Device 2 | 인터넷 없이 로봇 안에서 도는 경량 모델. 새 로봇 형태에 몇 시간 분량 데이터로 적응 |
+
+- 손가락 다섯 개, 22자유도 로봇 손으로 매듭 묶기 같은 섬세한 작업을 시연했습니다(Apptronik Apollo 2).
+- 한 모델은 Google AI Studio에서 무료로 시험해 볼 수 있습니다.
+- 2026년 6월 한 달에만 체화(embodied) AI 기반 모델이 13개 이상 나왔습니다.
+
+## 2. 업계 지형
+
+| 구분 | 주요 기업 | 특징 |
+|---|---|---|
+| 휴머노이드 제조 | Figure(기업가치 390억 달러), 1X(100억), Apptronik(50억) | Figure는 자체 VLA 'Helix'로 Figure 03 구동 |
+| 로봇 범용 두뇌 | Physical Intelligence(56억), Skild AI(45억) | 어떤 로봇에도 쓰는 범용 모델 지향 |
+| 수직 통합 | Tesla | 칩·제어망을 직접 개발 |
+| 공개 | Unitree | 연구용 모델 오픈소스 공개 |
+| 개발 도구 | NVIDIA | 로봇 학습용 소프트웨어 제공 |
+
+- 같은 날(2026.7.30) 미국 연방통신위원회(FCC)가 중국산 휴머노이드 로봇 수입을 금지했다는 보도가 있습니다(Forkast).
+
+## 3. 현실적인 평가
+
+- 시연은 화려하지만 가정에 들어오기에는 아직 멀었다는 평가가 많습니다(The Next Web).
+- 안전성과 실제 배치가 가장 큰 숙제입니다(AI Business).
+
+## 4. 월드 모델과의 연결
+
+로봇은 현실에서 시행착오를 겪기 어렵기 때문에, AI가 만든 가상 세계(월드 모델)에서 먼저 연습합니다. Genie 4 발표 때 로봇이 가상 공간에서 계획을 검증한 뒤 현실에서 실행하는 시연이 함께 나왔습니다. → [03-game-culture/02-world-models.md](https://github.com/altarry-prog/ai-game-culture/blob/main/docs/02-world-models.md)
+
+## 출처
+
+- Google DeepMind, Gemini Robotics 2: https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/
+- The Next Web: https://thenextweb.com/news/gemini-robotics-2-whole-body-humanoid-control
+- The New Stack: https://thenewstack.io/gemini-robotics-2/
+- eWeek (2026.8.3): https://www.eweek.com/news/google-gemini-ai-controls-humanoid-robots/
+- TUN: https://www.tun.com/home/?p=39268
+- Forkast: https://forkast.news/google-ships-the-first-ai-model-suite-that-controls-a-full-humanoid-from-feet-to-fingertips/
+- ABI Research, 로봇 기반 모델 생태계: https://www.abiresearch.com/market-research/insight/7787527-robotics-foundation-models-early-ecosystem
+- AI Business: https://aibusiness.com/robotics/google-deepmind-gemini-2-humanoid-model
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

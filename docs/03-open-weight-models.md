@@ -1,0 +1,46 @@
+# 오픈 웨이트(공개 가중치) 모델
+
+> 오픈 웨이트: 모델의 학습된 값(가중치)을 공개해서, 누구나 내려받아 자기 서버에서 돌릴 수 있는 모델. 기관 내부 자료를 외부로 보내지 않고 AI를 쓸 수 있어 공공기관에 중요합니다.
+
+## 2026년 주요 공개 모델
+
+| 모델 | 개발 | 공개 시점 | 특징 |
+|---|---|---|---|
+| Qwen 3.5 | 알리바바 | 2026.2.16 | 3,970억 매개변수 중 170억만 활성화하는 MoE 구조 |
+| Qwen 3.6 | 알리바바 | 2026.4 | |
+| **DeepSeek V4** (Pro / Flash) | DeepSeek | 2026.4.24 미리보기 | Pro: 1.6조 매개변수(활성 490억), Flash: 2,840억(활성 130억). 둘 다 100만 토큰 문맥, MIT 라이선스 |
+| GLM-5.2 | Zhipu | 2026.6.13 | |
+| DeepSeek V4 Pro 정식판, Qwen 3.8, Meta Muse Glimmer | 각사 | 2026.8 | 열흘 사이 대형 공개 모델 3종이 연이어 나옴. Qwen 3.8은 2.4조 매개변수로 알리바바가 처음 최대 모델을 공개 |
+| Kimi K3 | Moonshot AI | 2026 | 2.8조 매개변수, Fable 5에 근접한다고 주장 |
+| DeepSeek V4.1 Flash | DeepSeek | 2026.12.14 | 허깅페이스 인기 1위 |
+
+- 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
+- 스위스는 유럽 저작권법을 지키도록 설계한 국가 공개 모델 **Apertus**를 운영합니다(1.5판 2026.7). 'AI 주권' 사례로 자주 언급됩니다.
+
+## 성능 수준
+
+- DeepSeek V4 Pro: SWE-bench Verified 80.6%(2026년 6월 기준 공개 모델 최고), LiveCodeBench 93.5%
+- 초기 시험자들은 DeepSeek V4가 Claude Opus 4.8, GPT-5.6 Sol에 근접하면서 비용은 훨씬 싸다고 평가했습니다.
+- 다만 "최신 비공개 모델을 전부 이긴 것은 아니다"라는 평가(VentureBeat)가 균형 잡힌 시각입니다.
+
+## 공공기관이 볼 점
+
+- **장점**: 내부망 설치 가능, 개인정보·내부 문서를 밖으로 보내지 않음, 비용 예측 쉬움
+- **단점**: 대형 모델은 고가의 GPU가 필요함, 보안 패치·관리를 직접 해야 함
+- **라이선스 확인 필수**: MIT, Apache 2.0은 상업적 이용까지 자유롭지만, 모델마다 조건이 다릅니다.
+- 국내에는 과기정통부 '독자 AI 파운데이션 모델 프로젝트'가 있고, 선정 모델을 범정부 AI 공통기반에 넣을 계획입니다. → [02-library-public/01-korea-public-ai-policy.md](https://github.com/altarry-prog/ai-library-public/blob/main/docs/01-korea-public-ai-policy.md)
+
+## 출처
+
+- TechCrunch, DeepSeek V4 미리보기 (2026.4.24): https://techcrunch.com/2026/04/24/deepseek-previews-new-ai-model-that-closes-the-gap-with-frontier-models/
+- Caixin, DeepSeek V4 사양: https://www.caixinglobal.com/2026-04-27/deepseek-launches-new-ai-model-as-funding-rumors-spread-102438295.html
+- VentureBeat, DeepSeek V4: https://venturebeat.com/technology/deepseek-v4-arrives-with-near-state-of-the-art-intelligence-at-1-6th-the-cost-of-opus-4-7-gpt-5-5
+- Cybernews, DeepSeek·Qwen 3.8: https://cybernews.com/ai-news/deepseek-and-alibaba-launch-fresh-assaults-on-frontier-ai/
+- Yicai, 중국 기업의 공개 모델 전략: https://www2.yicaiglobal.com/news/chinas-ai-giants-embrace-open-weights-putting-pressure-on-closed-source-rivals
+- Digital Applied, 상반기 공개 모델 회고: https://www.digitalapplied.com/blog/open-weight-ai-models-h1-2026-retrospective-deepseek-qwen-llama
+- Tech Insider, DeepSeek V4 vs GLM-5.2 vs Qwen: https://tech-insider.org/deepseek-v4-vs-glm-5-2-vs-qwen-2026/
+- Wikipedia, Apertus: https://en.wikipedia.org/wiki/Apertus_(LLM)
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

@@ -1,0 +1,66 @@
+# AI 에이전트와 연결 표준
+
+> 에이전트: 질문에 답만 하는 게 아니라, 목표를 받아 스스로 계획하고 도구를 써서 일을 끝까지 해내는 AI
+
+## 1. 컴퓨터를 직접 조작하는 AI (Computer Use)
+
+사람처럼 화면을 보고 마우스와 키보드로 프로그램을 다루는 기술입니다. API가 없는 오래된 업무 시스템도 AI가 다룰 수 있게 해 줍니다.
+
+| 시점 | 사례 |
+|---|---|
+| 2024 하반기 | Anthropic, Claude 컴퓨터 사용 기능 첫 공개 |
+| 2026.2 | NIST(미국 표준기술연구소)가 'AI 에이전트 표준 이니셔티브' 시작 |
+| 2026 상반기 | Microsoft Copilot Studio의 컴퓨터 사용 에이전트 정식 출시 |
+| 2026.8.19 | Anthropic, 컴퓨터 사용·브라우저 사용·Files API·Agent Skills API를 같은 날 정식 출시 |
+| 2026.9.10 | OpenAI, Agents API 공개 베타 (Codex 실행 환경을 API 하나로 제공) |
+| 2026.9.11 | Salesforce, 역할별 Agentforce 에이전트 7종 출시 |
+
+- 성능 추이(OSWorld 류 컴퓨터 사용 시험): 2024년 중반 약 28% → 2025년 중반 약 64% → 2026년 초 72% 돌파(DEV Community 정리). 다만 사람이 2분이면 끝낼 일을 에이전트는 4~6분 걸리는 등 속도는 아직 느립니다.
+
+## 2. 기업 도입 현황
+
+- Gartner는 2026년까지 기업용 앱의 40%에 업무 특화 AI 에이전트가 들어갈 것으로 전망했습니다.
+- 에이전트 소프트웨어 지출은 2026년 2,070억 달러로 전망(Gartner, VentureBeat 인용).
+- 반면 기업의 75%가 에이전트를 쓰지만 시험·보안·비용 통제는 따라가지 못한다는 조사도 나왔습니다.
+- EY는 다중 에이전트 체계를 글로벌 감사 플랫폼에 넣어 150여 개국 13만 명의 업무를 지원합니다.
+
+## 3. 연결 표준: MCP와 AAIF
+
+### MCP (Model Context Protocol)
+
+- AI 모델을 도구·데이터·앱에 연결하는 공통 규약입니다. "AI용 USB 포트"라고 이해하면 쉽습니다.
+- Anthropic이 2024년 말 공개했고, Claude, ChatGPT, Gemini, Microsoft Copilot, VS Code, Cursor 등이 채택했습니다.
+- 공개된 MCP 서버가 1만 개를 넘었습니다(2025년 12월 기준).
+
+### AAIF (Agentic AI Foundation)
+
+- 2025년 12월 9일 리눅스재단 산하에 설립된 에이전트 AI 중립 재단입니다.
+- 창립 프로젝트: Anthropic의 **MCP**, Block의 **goose**(로컬 우선 오픈소스 에이전트), OpenAI의 **AGENTS.md**(코딩 에이전트용 안내 파일 규약)
+- Google, Microsoft, AWS, Cloudflare, Bloomberg가 지원합니다.
+- 2026년에는 MCP Dev Summit, AGNTCon + MCPCon 등 행사를 운영합니다.
+
+### 거버넌스 도구
+
+- Microsoft: 에이전트가 할 수 있는 일을 정하는 공개 표준 'Agent Control Specification' 발표
+- Boomi: 에이전트와 핵심 업무 시스템 사이에서 권한·비용을 통제하는 'Agent Control Plane'
+
+## 4. 도서관·공공에 주는 시사점
+
+- **데이터를 MCP로 열면 AI가 바로 씁니다**: 국립중앙도서관은 2026년 8월 '도서관 정보나루'를 MCP로 제공하기 시작했습니다. → [02-library-public/02-libraries-korea.md](https://github.com/altarry-prog/ai-library-public/blob/main/docs/02-libraries-korea.md)
+- **에이전트 권한 관리가 핵심 과제**: 누가 AI에게 어떤 권한을 줄지 내부 규칙이 먼저 필요합니다.
+- **AGENTS.md 개념 응용**: 업무 매뉴얼을 AI가 읽을 수 있는 안내 파일로 정리해 두면, 업무용 에이전트를 만들 때 그대로 활용할 수 있습니다.
+
+## 출처
+
+- Linux Foundation, AAIF 설립 보도자료 (2025.12.9): https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation
+- MCP 블로그, AAIF 합류: https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/
+- AAIF 뉴스: https://aaif.io/
+- Enterprise DNA, Anthropic 컴퓨터 사용 정식 출시 (2026.8): https://enterprisedna.co/resources/news/anthropic-browser-use-computer-use-skills-api-enterprise-ga-august-2026/
+- Enterprise DNA, 에이전트 뉴스 모음: https://enterprisedna.co/resources/topics/agentic-ai
+- Oski, 기업 에이전트 동향(NIST, Gartner): https://oski.site/blog/ai-agents-news-enterprise/
+- DEV Community, 컴퓨터 사용 성능 추이: https://dev.to/jahanzaibai/ai-is-now-as-good-as-humans-at-using-computers-here-is-what-297-billion-in-q1-funding-says-about-l5o
+- a16z, 컴퓨터 사용과 에이전트 동료: https://a16z.com/the-rise-of-computer-use-and-agentic-coworkers/
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

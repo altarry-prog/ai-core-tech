@@ -1,0 +1,54 @@
+# 멀티모달·영상 생성
+
+> 멀티모달: 글뿐 아니라 이미지, 소리, 영상을 함께 이해하거나 만들어 내는 능력
+
+## 1. "눈과 귀가 달린" 언어 모델
+
+- **GPT-6.3 Astra (2026.12.11)**: 별도 도구(받아쓰기, 정지 화면 추출) 없이 소리와 영상을 직접 이해합니다. 목소리 톤 변화나 배경음까지 잡아내고, 1시간짜리 영상에서 다시 볼 부분을 스스로 고른다고 소개됐습니다.
+- **Gemini 4 Neon**: 복잡한 전문 차트 읽기 시험(Chartography) 73.5%
+- **Gemini 3 Deep Think**: 손으로 그린 스케치를 3D 프린터용 모델 파일로 바꿉니다.
+
+## 2. 영상 생성 모델 지형 (2026)
+
+| 모델 | 개발 | 시점 | 특징 |
+|---|---|---|---|
+| Veo 3.1 / 3.1 Fast | Google | 2025.10 | 원음(대사·효과음) 동시 생성 |
+| Kling 3.0 | 콰이쇼우 | 2026.2.5 | 4K, 다국어 음성 |
+| Seedance 2.0 | 바이트댄스 | 2026.2.12 | 출시 직후 음성 포함 영상 순위 1위 |
+| LTX-2.3 | Lightricks | 2026.3.5 | 4K·음성·공개 가중치를 함께 갖춘 첫 오픈소스 계열 |
+| Veo 3.1 Lite | Google | 2026.3.31 | 저가형, 720p 초당 0.05달러 |
+| Seedance 2.5 | 바이트댄스 | 2026.7.31 | 긴 이야기, 참조 기반 생성, 정밀 편집 |
+| HunyuanVideo 1.5 | 텐센트 | 2026 | 무료 공개, 그래픽 메모리 13.6GB로 720p 생성 |
+
+### 주요 사건: OpenAI의 영상 생성 철수
+
+- 2026.3.24~25: OpenAI가 Sora 앱과 API 종료 발표
+- 2026.4.26: Sora 앱 종료
+- 2026.9.24: Sora 2 API 종료, 1대1 대체 모델 없음
+- 같은 시기 Google은 Gemini API의 Veo 3.1 미리보기 모델을 10월 22일 종료했습니다.
+
+**교훈**: 서비스가 갑자기 끝날 수 있습니다. 도서관 프로그램에서 특정 AI 도구에 의존할 때는 대체 도구를 함께 정해 두세요.
+
+## 3. 작동 원리 한 줄 요약
+
+최근 영상 모델 대부분(Sora 2, Veo 3, Kling, Seedance, Hunyuan, LTX 등)은 **확산 트랜스포머(DiT)** 구조입니다. 잡음에서 시작해 조금씩 그림을 다듬는 '확산' 방식에, 시간과 공간을 작은 조각으로 나눠 처리하는 트랜스포머를 결합했습니다. → [06-how-it-works.md](06-how-it-works.md)
+
+## 4. 활용 아이디어 (도서관)
+
+- 책 속 장면을 짧은 영상으로 만드는 창작 수업 (저작권이 끝난 고전 작품 활용)
+- 지역 옛 사진을 움직이는 영상으로 되살리는 아카이브 프로그램 (원본과 AI 결과물을 분명히 구분 표시)
+- 영상 생성 결과물로 "AI가 만든 영상 구별하기" 리터러시 교육
+
+## 출처
+
+- smhn.info, GPT-6.3 Astra 음성·영상 이해: https://smhn.info/202612-openai-gpt-6-3-astra-launch-persistent-mode
+- WaveSpeed, 2026 영상 생성 뉴스: https://www.wavespeed.ai/blog/posts/ai-video-generation-news-2026/
+- WaveSpeed, 영상 생성 모델 가이드: https://wavespeed.ai/blog/posts/ai-video-generation-models-2026/
+- Pinggy, 2026 영상 생성 모델 (2026.10 갱신): https://pinggy.io/blog/best_video_generation_ai_models/
+- Magic Hour, 영상 모델 출시 추적: https://magichour.ai/blog/ai-video-model-release-tracker-2026
+- YourStory, Veo 3.1 Lite와 Sora 종료: https://yourstory.com/ai-story/google-brings-cheaper-ai-video-gen-model-amidst-sora-changes
+- DEV Community, 오픈소스 영상 모델 비교: https://dev.to/lightningdev123/top-text-to-video-models-in-2026-quality-control-and-realism-n9n
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성
