@@ -23,6 +23,14 @@
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
 
+## 최근 논문
+
+alphaXiv로 매일 찾는 사전 공개 논문입니다(동료 심사 전). 전체 목록: [data/papers.jsonl](data/papers.jsonl) · 날짜별: [papers](papers/)
+
+<!-- PAPERS:START -->
+- (첫 수집을 기다리는 중입니다)
+<!-- PAPERS:END -->
+
 ## 정리 문서
 
 | 파일 | 내용 |
