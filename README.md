@@ -3,22 +3,17 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-18
+- **마지막 갱신**: 2026-12-22
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
-- **2026-12-11** [모델] [OpenAI, GPT-6.3 Astra 출시 — 음성·영상을 도구 없이 직접 이해](https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/)
-- **2026-11-18** [모델] [Google, Gemini 4 Neon 출시 — Carbon급 성능을 더 빠르고 싸게](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
-- **2026-11-09** [모델] [Anthropic, Claude Fable 5.2·Mythos 5.2 출시 — 최대 30% 빠르고 20% 저렴](https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/)
-- **2026-09-22** [모델] [Anthropic, Claude Opus 5.5 출시](https://tech-insider.org/claude-opus-5-5-fable-5-1-cost-2026/)
-- **2026-08-19** [에이전트] [Anthropic, 컴퓨터 사용·브라우저 사용·Agent Skills API 정식 출시](https://enterprisedna.co/resources/news/anthropic-browser-use-computer-use-skills-api-enterprise-ga-august-2026/)
-- **2026-07-30** [로봇] [Google DeepMind, Gemini Robotics 2 — 휴머노이드 몸 전체 제어](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)
-- **2026-04-24** [오픈모델] [DeepSeek V4 공개 — 1.6조 매개변수 공개 모델](https://techcrunch.com/2026/04/24/deepseek-previews-new-ai-model-that-closes-the-gap-with-frontier-models/)
-- **2026-04-13** [지표] [스탠퍼드 AI Index 2026 발간](https://hai.stanford.edu/ai-index/2026-ai-index-report)
-- **2025-12-09** [표준] [리눅스재단, Agentic AI Foundation 설립 — MCP·goose·AGENTS.md](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)
+- **2026-12-21** [모델] [Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — 가격은 그대로, 코딩·분석·디자인 강화](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- **2026-12-21** [모델] [OpenAI, 사이버 보안 모델 GPT-6.2 Cyber 제한 공개](https://openai.com/index/introducing-gpt-6-2-cyber/)
+- **2026-12-21** [모델] [OpenAI, 새 프로그램 Voyager의 첫 모델 GPT-Ada 일부 고객에 공개](https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/)
+- **2026-12-18** [모델] [Google, 코딩·에이전트용 모델 Gemini Helium 공개](https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

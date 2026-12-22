@@ -6,9 +6,9 @@
 
 | 기업 | 최상위 | 주력·중간 | 가볍고 빠른 모델 |
 |---|---|---|---|
-| Anthropic | Claude Fable 5.2 (공개) / Mythos 5.2 (검증 기관 전용) | Claude Opus 5.5 | Sonnet 5.5, Haiku 5.5 |
+| Anthropic | Claude Fable 5.2 (공개) / Mythos 5.2 (검증 기관 전용) | Claude Opus 5.6 | Sonnet 5.6, Haiku 5.5 |
 | OpenAI | GPT-6.3 Astra | GPT-6.2 Sol 등 | Luna 등 |
-| Google | Gemini 4 Carbon | Gemini 4 Neon | Gemini 4 Hydrogen |
+| Google | Gemini 4 Carbon | Gemini 4 Neon | Gemini 4 Hydrogen, Gemini Helium |
 
 이름 체계가 복잡해져 사용자들 사이에서도 "어느 게 상위 모델인지 모르겠다"는 반응이 나왔습니다(9to5Google 댓글 등).
 
@@ -24,6 +24,7 @@
 | 2026.9.1 | Fable 5.1 / Mythos 5.1 | 비용 절감, 과잉 차단 감소. EU AI법에 맞춰 텍스트·파일 출력에 보이지 않는 워터마크 첫 적용 |
 | 2026.9.22 | **Claude Opus 5.5** | Fable 5.1급 성능을 더 싼 값에. 입력 100만 토큰당 4달러, 출력 20달러 |
 | 2026.11.9 | **Fable 5.2 / Mythos 5.2** | Fable 5.1보다 최대 30% 빠르고 20% 저렴. 입력 8달러, 출력 40달러 |
+| 2026.12.21 | **Claude Opus 5.6 / Sonnet 5.6** | 가격 동결(Opus 입력 4달러·출력 20달러, Sonnet 2달러·10달러). 생물·사이버·암호 해독·LLM 사전학습 안전장치. Sonnet 5.6은 무료 요금제 기본 모델 |
 
 - Anthropic은 일상 업무에는 Opus 5.5를, 가장 크고 모호한 기술 과제에는 Fable을 권장합니다.
 - Anthropic 핵심 코드베이스에 합쳐지는 변경의 90% 이상을 Claude가 작성한다고 밝혔습니다(사람의 안내 하에).
@@ -40,6 +41,8 @@
 | 2026.11.17 | GPT-6.2 Astra / Sol | 엇갈린 반응 (요청을 잘못 이해한다는 불만) |
 | 2026.11.24 | 의료용 모델 구성 | 보호 대상 건강정보 처리 요건 포함 |
 | 2026.12.11 | **GPT-6.3 Astra** | 음성·영상을 도구 없이 직접 이해하는 첫 Astra. API 속도 25% 향상 |
+| 2026.12.21 | GPT-6.2 Cyber | 보안 전용. 선정된 Daybreak Red 고객에게만 제공 |
+| 2026.12.21 | GPT-Ada | Voyager 프로그램 첫 모델. 칩 설계·커널 최적화·물리 공학 등에서 시험, 선정 고객 전용 |
 
 - OpenAI는 영상 생성 앱 Sora를 2026년 4월 26일 종료했고, Sora 2 API도 9월 24일 종료했습니다. → [03-game-culture/02-world-models.md](https://github.com/altarry-prog/ai-game-culture/blob/main/docs/02-world-models.md)
 
@@ -53,6 +56,7 @@
 | 2026.10.28 | **Gemini 4 Carbon** | 가장 어려운 장기 과제용 |
 | 2026.11 둘째 주 | Gemini 4 Hydrogen | 빠른 일상용 |
 | 2026.11.18 | **Gemini 4 Neon** | Carbon급 성능을 더 빠르고 싸게. 입력 3달러, 출력 15달러, 100만 토큰 문맥 |
+| 2026.12.18 | Gemini Helium | 코딩·에이전트용. 입력 1.50달러, 출력 7.50달러(보도 기준) |
 
 - Neon 발표 시점 Artificial Analysis 지능 지수: Claude Fable 5.2(65) > GPT-6.2 Astra(62) > Gemini 4 Neon(61)
 - Gemini 앱 모델 선택: 자동 / 일상(Hydrogen) / 심층 분석(Neon) / 코드·복잡한 일(Carbon)
@@ -82,7 +86,12 @@
 - 9to5Google, Gemini 4 Neon: https://9to5google.com/2026/11/18/gemini-4-neon-announcement/
 - Google, Gemini 3 Deep Think: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-deep-think/
 - Chrome Unboxed, Deep Think 점수: https://chromeunboxed.com/googles-new-gemini-3-deep-think-update-pushes-the-boundaries-of-ai-reasoning/
+- Anthropic, Claude Opus 5.6·Sonnet 5.6 (2026.12.21): https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- OpenAI, GPT-6.2 Cyber (2026.12.21): https://openai.com/index/introducing-gpt-6-2-cyber/
+- Fortune, GPT-Ada (2026.12.21): https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/
+- ThreatAft, Gemini Helium (2026.12.19): https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: Claude Opus 5.6·Sonnet 5.6, GPT-6.2 Cyber, GPT-Ada, Gemini Helium 추가
