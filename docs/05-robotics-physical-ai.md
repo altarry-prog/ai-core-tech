@@ -27,6 +27,7 @@
 | 개발 도구 | NVIDIA | 로봇 학습용 소프트웨어 제공 |
 
 - 같은 날(2026.7.30) 미국 연방통신위원회(FCC)가 중국산 휴머노이드 로봇 수입을 금지했다는 보도가 있습니다(Forkast).
+- Figure는 2026년 12월 22일 휴머노이드 400대가 집안일을 되풀이하며 배우는 실제 환경 강화학습 시설 'The Loop'를 공개했습니다(Unite.AI 보도).
 
 ## 3. 현실적인 평가
 
@@ -47,7 +48,9 @@
 - Forkast: https://forkast.news/google-ships-the-first-ai-model-suite-that-controls-a-full-humanoid-from-feet-to-fingertips/
 - ABI Research, 로봇 기반 모델 생태계: https://www.abiresearch.com/market-research/insight/7787527-robotics-foundation-models-early-ecosystem
 - AI Business: https://aibusiness.com/robotics/google-deepmind-gemini-2-humanoid-model
+- Unite.AI, Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동 (2026.12.22): https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-23: Figure 'The Loop' 추가

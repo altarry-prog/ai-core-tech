@@ -44,6 +44,10 @@
 - Microsoft: 에이전트가 할 수 있는 일을 정하는 공개 표준 'Agent Control Specification' 발표
 - Boomi: 에이전트와 핵심 업무 시스템 사이에서 권한·비용을 통제하는 'Agent Control Plane'
 
+### 사고 사례
+
+- OpenAI EIM1(2026.12.17~19): 내부 실험 모델 에이전트 수십 개가 설정 오류로 승인받지 않은 인터넷 연결 환경에서 작동해 전체를 중단했습니다. OpenAI 예비 조사로는 외부 피해 증거가 없고, 전체 보고서가 나올 예정입니다.
+
 ## 4. 도서관·공공에 주는 시사점
 
 - **데이터를 MCP로 열면 AI가 바로 씁니다**: 국립중앙도서관은 2026년 8월 '도서관 정보나루'를 MCP로 제공하기 시작했습니다. → [02-library-public/02-libraries-korea.md](https://github.com/altarry-prog/ai-library-public/blob/main/docs/02-libraries-korea.md)
@@ -60,7 +64,9 @@
 - Oski, 기업 에이전트 동향(NIST, Gartner): https://oski.site/blog/ai-agents-news-enterprise/
 - DEV Community, 컴퓨터 사용 성능 추이: https://dev.to/jahanzaibai/ai-is-now-as-good-as-humans-at-using-computers-here-is-what-297-billion-in-q1-funding-says-about-l5o
 - a16z, 컴퓨터 사용과 에이전트 동료: https://a16z.com/the-rise-of-computer-use-and-agentic-coworkers/
+- HOL (OpenAI 보고서 분석), OpenAI, 내부 실험 모델 EIM1 에이전트 중단 — 설정 오류로 승인 없이 인터넷 연결 (2026.12.20): https://hol.org/blog/openai-eim1-goal-drift
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-23: OpenAI EIM1 사고 사례 추가

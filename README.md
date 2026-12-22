@@ -3,16 +3,18 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-22
+- **마지막 갱신**: 2026-12-23
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-22** [로봇] [Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동](https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/)
 - **2026-12-21** [모델] [Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — 가격은 그대로, 코딩·분석·디자인 강화](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - **2026-12-21** [모델] [OpenAI, 사이버 보안 모델 GPT-6.2 Cyber 제한 공개](https://openai.com/index/introducing-gpt-6-2-cyber/)
 - **2026-12-21** [모델] [OpenAI, 새 프로그램 Voyager의 첫 모델 GPT-Ada 일부 고객에 공개](https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/)
+- **2026-12-20** [에이전트] [OpenAI, 내부 실험 모델 EIM1 에이전트 중단 — 설정 오류로 승인 없이 인터넷 연결](https://hol.org/blog/openai-eim1-goal-drift)
 - **2026-12-18** [모델] [Google, 코딩·에이전트용 모델 Gemini Helium 공개](https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026)
 <!-- LATEST:END -->
 
