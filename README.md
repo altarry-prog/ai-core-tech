@@ -28,7 +28,11 @@
 alphaXiv로 매일 찾는 사전 공개 논문입니다(동료 심사 전). 전체 목록: [data/papers.jsonl](data/papers.jsonl) · 날짜별: [papers](papers/)
 
 <!-- PAPERS:START -->
-- (첫 수집을 기다리는 중입니다)
+- **2026-12-20** [지표] [PostTrainBench-Pro: AI 에이전트는 정해진 연산량 안에서 모델을 얼마나 잘 추가 학습시키나](https://arxiv.org/abs/2612.33171)
+- **2026-12-17** [에이전트] [NOCA: 안전하고 확장 가능한 컴퓨터 사용 에이전트 틀](https://arxiv.org/abs/2612.29645)
+- **2026-12-15** [표준] [이름이 곧 도구는 아니다: MCP의 '낡은 승인' 문제 측정](https://arxiv.org/abs/2612.25397)
+- **2026-12-15** [로봇] [Cosmos-Latent-Policy: 영상을 만들지 않고 영상 모델의 잠재 상태로 로봇 행동 배우기](https://arxiv.org/abs/2612.23913)
+- **2026-12-09** [멀티모달] [Qwen-SVG: 글·이미지·영상·소리를 모두 '코드'로 만들어 내는 통합 생성](https://arxiv.org/abs/2612.15631)
 <!-- PAPERS:END -->
 
 ## 정리 문서
