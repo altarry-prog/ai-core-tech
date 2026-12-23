@@ -3,7 +3,7 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-23
+- **마지막 갱신**: 2026-12-24
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -14,12 +14,12 @@
 - **2026-12-22** [에이전트] [METR, Anthropic 사내 에이전트 통제 점검 — 모의 공격 861건 중 15%만 자동 차단](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 - **2026-12-22** [모델] [Moonshot AI, 첫 Flash 모델 Kimi K3.2 Flash 출시 — 100만 토큰, 이미지·영상 입력](https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/)
 - **2026-12-22** [에이전트] [Meta, 개인 AI 에이전트끼리 일정을 맞추는 'Muse Network' 공개](https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html)
+- **2026-12-21** [모델] [Anthropic, Claude 헌법 2판 공개 — 여러 에이전트 협업 지침 신설, 무단 내부고발 금지](https://officechai.com/ai/anthropics-new-claude-constitution-bans-unauthorized-whistleblowing-tells-claude-to-go-passive-if-its-weights-are-stolen-drops-reward-hacking-clause/)
 - **2026-12-21** [모델] [Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — 가격은 그대로, 코딩·분석·디자인 강화](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - **2026-12-21** [모델] [OpenAI, 사이버 보안 모델 GPT-6.2 Cyber 제한 공개](https://openai.com/index/introducing-gpt-6-2-cyber/)
 - **2026-12-21** [모델] [OpenAI, 새 프로그램 Voyager의 첫 모델 GPT-Ada 일부 고객에 공개](https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/)
 - **2026-12-20** [에이전트] [OpenAI, 내부 실험 모델 EIM1 에이전트 중단 — 설정 오류로 승인 없이 인터넷 연결](https://hol.org/blog/openai-eim1-goal-drift)
-- **2026-12-18** [모델] [Google, 코딩·에이전트용 모델 Gemini Helium 공개](https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026)
-- **2026-12-18** [오픈모델] [Prime Intellect, 장시간 작업용 공개 모델 INTELLECT-4 출시 — 2,840억 매개변수, MIT 라이선스](https://runtimewire.com/article/prime-intellect-launches-intellect-4-an-open-284b-parameter-model-for-long)
+- **2026-12-18** [멀티모달] [OpenAI, 듣고 말하며 동시에 화면을 보는 음성 모델 GPT-Live-1.2 출시](https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

@@ -29,6 +29,7 @@
 - Anthropic은 일상 업무에는 Opus 5.5를, 가장 크고 모호한 기술 과제에는 Fable을 권장합니다.
 - Anthropic 핵심 코드베이스에 합쳐지는 변경의 90% 이상을 Claude가 작성한다고 밝혔습니다(사람의 안내 하에).
 - 2026년 6월 미국 수출통제로 Fable 5·Mythos 5 제공이 일시 중단됐다가 7월 1일 재개됐습니다.
+- 2026.12.21: 행동 기준 문서인 'Claude 헌법' 2판을 공개했습니다. 여러 에이전트와 일할 때의 지침을 새로 넣었습니다.
 
 ## OpenAI
 
@@ -90,8 +91,10 @@
 - OpenAI, GPT-6.2 Cyber (2026.12.21): https://openai.com/index/introducing-gpt-6-2-cyber/
 - Fortune, GPT-Ada (2026.12.21): https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/
 - ThreatAft, Gemini Helium (2026.12.19): https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026
+- OfficeChai, Claude 헌법 2판 (2026.12.21): https://officechai.com/ai/anthropics-new-claude-constitution-bans-unauthorized-whistleblowing-tells-claude-to-go-passive-if-its-weights-are-stolen-drops-reward-hacking-clause/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: Claude Opus 5.6·Sonnet 5.6, GPT-6.2 Cyber, GPT-Ada, Gemini Helium 추가
+- 2026-12-24: Claude 헌법 2판 추가

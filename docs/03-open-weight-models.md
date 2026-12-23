@@ -15,6 +15,7 @@
 | DeepSeek V4.1 Flash | DeepSeek | 2026.12.14 | 허깅페이스 인기 1위 |
 | Mistral 5 Flash / Nano | Mistral AI | 2026.12.17 미리보기 | Flash: 4,220억 매개변수(활성 약 240억), Nano: 950억(활성 약 70억). 둘 다 100만 토큰. 변형 MIT 라이선스라 조건 확인 필요 |
 | INTELLECT-4 | Prime Intellect | 2026.12.18 | 2,840억 매개변수(활성 130억), 100만 토큰, MIT. DeepSeek V4 Flash 기반 추가 학습 |
+| Muse Glimmer 1.5 | Meta | 2026.12.18 | 300억 매개변수(밀집형), 약 105만 토큰, Apache 2.0 |
 | Kimi K3.2 Flash | Moonshot AI | 2026.12.22 (가중치는 공개 예정) | 100만 토큰, 이미지·영상 입력. 대량·빠른 응답용 소형 모델 |
 
 - 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
@@ -46,8 +47,10 @@
 - PYMNTS, Moonshot AI, 첫 Flash 모델 Kimi K3.2 Flash 출시 — 100만 토큰, 이미지·영상 입력 (2026.12.22): https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/
 - RuntimeWire, Prime Intellect, 장시간 작업용 공개 모델 INTELLECT-4 출시 — 2,840억 매개변수, MIT 라이선스 (2026.12.18): https://runtimewire.com/article/prime-intellect-launches-intellect-4-an-open-284b-parameter-model-for-long
 - Tech Insider, Mistral, 공개 가중치 모델 Mistral 5 Flash·Nano 미리보기 공개 (2026.12.17): https://tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million/
+- af.net 출시 목록, Meta Muse Glimmer 1.5 (2026.12.18): https://af.net/realtime/ai-model-releases-december-2026/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: Mistral 5, INTELLECT-4, Kimi K3.2 Flash 추가
+- 2026-12-24: Muse Glimmer 1.5 추가
