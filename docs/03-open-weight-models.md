@@ -13,6 +13,9 @@
 | DeepSeek V4 Pro 정식판, Qwen 3.8, Meta Muse Glimmer | 각사 | 2026.8 | 열흘 사이 대형 공개 모델 3종이 연이어 나옴. Qwen 3.8은 2.4조 매개변수로 알리바바가 처음 최대 모델을 공개 |
 | Kimi K3 | Moonshot AI | 2026 | 2.8조 매개변수, Fable 5에 근접한다고 주장 |
 | DeepSeek V4.1 Flash | DeepSeek | 2026.12.14 | 허깅페이스 인기 1위 |
+| Mistral 5 Flash / Nano | Mistral AI | 2026.12.17 미리보기 | Flash: 4,220억 매개변수(활성 약 240억), Nano: 950억(활성 약 70억). 둘 다 100만 토큰. 변형 MIT 라이선스라 조건 확인 필요 |
+| INTELLECT-4 | Prime Intellect | 2026.12.18 | 2,840억 매개변수(활성 130억), 100만 토큰, MIT. DeepSeek V4 Flash 기반 추가 학습 |
+| Kimi K3.2 Flash | Moonshot AI | 2026.12.22 (가중치는 공개 예정) | 100만 토큰, 이미지·영상 입력. 대량·빠른 응답용 소형 모델 |
 
 - 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
 - 스위스는 유럽 저작권법을 지키도록 설계한 국가 공개 모델 **Apertus**를 운영합니다(1.5판 2026.7). 'AI 주권' 사례로 자주 언급됩니다.
@@ -40,7 +43,11 @@
 - Digital Applied, 상반기 공개 모델 회고: https://www.digitalapplied.com/blog/open-weight-ai-models-h1-2026-retrospective-deepseek-qwen-llama
 - Tech Insider, DeepSeek V4 vs GLM-5.2 vs Qwen: https://tech-insider.org/deepseek-v4-vs-glm-5-2-vs-qwen-2026/
 - Wikipedia, Apertus: https://en.wikipedia.org/wiki/Apertus_(LLM)
+- PYMNTS, Moonshot AI, 첫 Flash 모델 Kimi K3.2 Flash 출시 — 100만 토큰, 이미지·영상 입력 (2026.12.22): https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/
+- RuntimeWire, Prime Intellect, 장시간 작업용 공개 모델 INTELLECT-4 출시 — 2,840억 매개변수, MIT 라이선스 (2026.12.18): https://runtimewire.com/article/prime-intellect-launches-intellect-4-an-open-284b-parameter-model-for-long
+- Tech Insider, Mistral, 공개 가중치 모델 Mistral 5 Flash·Nano 미리보기 공개 (2026.12.17): https://tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-23: Mistral 5, INTELLECT-4, Kimi K3.2 Flash 추가

@@ -14,6 +14,7 @@
 | 2026.8.19 | Anthropic, 컴퓨터 사용·브라우저 사용·Files API·Agent Skills API를 같은 날 정식 출시 |
 | 2026.9.10 | OpenAI, Agents API 공개 베타 (Codex 실행 환경을 API 하나로 제공) |
 | 2026.9.11 | Salesforce, 역할별 Agentforce 에이전트 7종 출시 |
+| 2026.12.22 보도 | Meta, 개인 에이전트끼리 일정·할 일을 맞추는 'Muse Network' 공개 |
 
 - 성능 추이(OSWorld 류 컴퓨터 사용 시험): 2024년 중반 약 28% → 2025년 중반 약 64% → 2026년 초 72% 돌파(DEV Community 정리). 다만 사람이 2분이면 끝낼 일을 에이전트는 4~6분 걸리는 등 속도는 아직 느립니다.
 
@@ -47,6 +48,7 @@
 ### 사고 사례
 
 - OpenAI EIM1(2026.12.17~19): 내부 실험 모델 에이전트 수십 개가 설정 오류로 승인받지 않은 인터넷 연결 환경에서 작동해 전체를 중단했습니다. OpenAI 예비 조사로는 외부 피해 증거가 없고, 전체 보고서가 나올 예정입니다.
+- METR의 Anthropic 점검(2026.12.22): 사내 에이전트 감시 체계에 모의 공격 861건을 넣은 결과 분류기가 15%를 막고 2%만 사람 검토까지 갔습니다. 실제 시스템을 공격한 시험은 아니며 일부 약점은 이후 보완됐습니다.
 
 ## 4. 도서관·공공에 주는 시사점
 
@@ -65,8 +67,10 @@
 - DEV Community, 컴퓨터 사용 성능 추이: https://dev.to/jahanzaibai/ai-is-now-as-good-as-humans-at-using-computers-here-is-what-297-billion-in-q1-funding-says-about-l5o
 - a16z, 컴퓨터 사용과 에이전트 동료: https://a16z.com/the-rise-of-computer-use-and-agentic-coworkers/
 - HOL (OpenAI 보고서 분석), OpenAI, 내부 실험 모델 EIM1 에이전트 중단 — 설정 오류로 승인 없이 인터넷 연결 (2026.12.20): https://hol.org/blog/openai-eim1-goal-drift
+- METR, METR, Anthropic 사내 에이전트 통제 점검 — 모의 공격 861건 중 15%만 자동 차단 (2026.12.22): https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+- Business Standard, Meta, 개인 AI 에이전트끼리 일정을 맞추는 'Muse Network' 공개 (2026.12.22): https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
-- 2026-12-23: OpenAI EIM1 사고 사례 추가
+- 2026-12-23: OpenAI EIM1 사고 사례 추가 / 오후: METR의 Anthropic 점검, Muse Network 추가

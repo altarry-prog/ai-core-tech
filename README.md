@@ -11,11 +11,15 @@
 
 <!-- LATEST:START -->
 - **2026-12-22** [로봇] [Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동](https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/)
+- **2026-12-22** [에이전트] [METR, Anthropic 사내 에이전트 통제 점검 — 모의 공격 861건 중 15%만 자동 차단](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- **2026-12-22** [모델] [Moonshot AI, 첫 Flash 모델 Kimi K3.2 Flash 출시 — 100만 토큰, 이미지·영상 입력](https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/)
+- **2026-12-22** [에이전트] [Meta, 개인 AI 에이전트끼리 일정을 맞추는 'Muse Network' 공개](https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html)
 - **2026-12-21** [모델] [Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — 가격은 그대로, 코딩·분석·디자인 강화](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - **2026-12-21** [모델] [OpenAI, 사이버 보안 모델 GPT-6.2 Cyber 제한 공개](https://openai.com/index/introducing-gpt-6-2-cyber/)
 - **2026-12-21** [모델] [OpenAI, 새 프로그램 Voyager의 첫 모델 GPT-Ada 일부 고객에 공개](https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/)
 - **2026-12-20** [에이전트] [OpenAI, 내부 실험 모델 EIM1 에이전트 중단 — 설정 오류로 승인 없이 인터넷 연결](https://hol.org/blog/openai-eim1-goal-drift)
 - **2026-12-18** [모델] [Google, 코딩·에이전트용 모델 Gemini Helium 공개](https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026)
+- **2026-12-18** [오픈모델] [Prime Intellect, 장시간 작업용 공개 모델 INTELLECT-4 출시 — 2,840억 매개변수, MIT 라이선스](https://runtimewire.com/article/prime-intellect-launches-intellect-4-an-open-284b-parameter-model-for-long)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
