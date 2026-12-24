@@ -8,6 +8,7 @@
 - **Gemini 4 Neon**: 복잡한 전문 차트 읽기 시험(Chartography) 73.5%
 - **Gemini 3 Deep Think**: 손으로 그린 스케치를 3D 프린터용 모델 파일로 바꿉니다.
 - **실시간 양방향(full-duplex) 모델 (2026.12.16~18)**: Google Gemini Live Duplex 1, Thinking Machines Inkling Interaction, OpenAI GPT-Live-1.2가 잇따라 나왔습니다. 듣는 동시에 말하고, GPT-Live-1.2는 영상과 휴대전화 화면도 함께 봅니다.
+- **Mistral Voxtral 3.1 (2026.12.21, 미리보기)**: 받아쓰기 3종과 음성 합성 1종. 녹음 받아쓰기는 54개 언어를 지원하고 말하는 사람을 구분합니다. 가중치는 비공개입니다.
 
 ## 2. 영상 생성 모델 지형 (2026)
 
@@ -50,8 +51,10 @@
 - YourStory, Veo 3.1 Lite와 Sora 종료: https://yourstory.com/ai-story/google-brings-cheaper-ai-video-gen-model-amidst-sora-changes
 - DEV Community, 오픈소스 영상 모델 비교: https://dev.to/lightningdev123/top-text-to-video-models-in-2026-quality-control-and-realism-n9n
 - LavX News, GPT-Live-1.2와 실시간 양방향 모델 (2026.12.18): https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days
+- newaimodels.org 출시 목록, Mistral, 음성 모델 묶음 Voxtral 3.1 공개 — 받아쓰기 3종과 음성 합성 1종 (2026.12.21): https://newaimodels.org/releases/2026-12
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-24: GPT-Live-1.2 등 실시간 양방향 모델 추가
+- 2026-12-25: Mistral Voxtral 3.1 추가

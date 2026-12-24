@@ -17,6 +17,8 @@
 | INTELLECT-4 | Prime Intellect | 2026.12.18 | 2,840억 매개변수(활성 130억), 100만 토큰, MIT. DeepSeek V4 Flash 기반 추가 학습 |
 | Muse Glimmer 1.5 | Meta | 2026.12.18 | 300억 매개변수(밀집형), 약 105만 토큰, Apache 2.0 |
 | Kimi K3.2 Flash | Moonshot AI | 2026.12.22 (가중치는 공개 예정) | 100만 토큰, 이미지·영상 입력. 대량·빠른 응답용 소형 모델 |
+| GLM-5.4 | Z.ai(Zhipu) | 2026.12.23 | 7,540억 매개변수, 최대 100만 토큰. 가운데 28개 층을 두 번 통과시키는 루프 구조. 자체 라이선스(상업 이용 가능, 대형 API 사업자는 조건 있음) |
+| Hy4.1 flash | 텐센트 | 2026.12.24 | 2,200억 매개변수(활성 약 120억), 약 105만 토큰, 이미지 입력. 자체 라이선스라 조건 확인 필요 |
 
 - 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
 - 스위스는 유럽 저작권법을 지키도록 설계한 국가 공개 모델 **Apertus**를 운영합니다(1.5판 2026.7). 'AI 주권' 사례로 자주 언급됩니다.
@@ -50,9 +52,12 @@
 - Tech Insider, Mistral, 공개 가중치 모델 Mistral 5 Flash·Nano 미리보기 공개 (2026.12.17): https://tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million/
 - af.net 출시 목록, Meta Muse Glimmer 1.5 (2026.12.18): https://af.net/realtime/ai-model-releases-december-2026/
 - 아이뉴스24, '모두의 AI' 3사, 국산 언어 모델만으로 서비스 구성 (2026.12.24): https://www.inews24.com/view/9991871
+- Neurohive, Z.ai, 7,540억 매개변수 공개 가중치 모델 GLM-5.4 공개 — 가운데 층을 두 번 돌리는 '루프' 구조 (2026.12.23): https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/
+- Tencent (Hugging Face), 텐센트, 컴퓨터 사용을 강화한 공개 가중치 모델 Hy4.1 flash 공개 (2026.12.24): https://huggingface.co/tencent/Hy4.1-flash
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: Mistral 5, INTELLECT-4, Kimi K3.2 Flash 추가
 - 2026-12-24: Muse Glimmer 1.5 추가 / 오후: '모두의 AI' 모델 구성 추가
+- 2026-12-25: GLM-5.4, Hy4.1 flash 추가

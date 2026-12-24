@@ -30,6 +30,8 @@
 - Figure는 2026년 12월 22일 휴머노이드 400대가 집안일을 되풀이하며 배우는 실제 환경 강화학습 시설 'The Loop'를 공개했습니다(Unite.AI 보도).
 - 케이엔알시스템은 두 팔로 600kg을 드는 2톤급 산업용 '슈퍼 휴머노이드' 시제품을 공개했습니다(2026.12.23, 회사 발표).
 - Humanoid는 공장 작업 3종을 22만 2,000회 넘게 수행했다고 밝혔습니다(2026.12.23 보도, 성공률은 미공개).
+- 레인보우로보틱스 RB-Y1이 미국 전쟁부의 조건부 승인을 받아 FCC 안보 위협 장비 목록에서 빠졌습니다(2026.12.23 현지 시간). FCC 최종 인증은 남아 있습니다.
+- 중국 X-Humanoid는 바퀴형 휴머노이드 '톈이 3.0'을 공개하고 5년간 30억 위안 규모의 생태계 지원 계획을 밝혔습니다(2026.12.24, 회사 발표).
 
 ## 3. 현실적인 평가
 
@@ -53,9 +55,12 @@
 - Unite.AI, Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동 (2026.12.22): https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/
 - Interesting Engineering, 케이엔알시스템, 두 팔로 600kg을 드는 2톤급 '슈퍼 휴머노이드' 시제품 공개 (2026.12.23): https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot
 - Interesting Engineering, Humanoid, 공장 작업 3종 22만 2,000회 수행 기록 공개 — 새 바퀴형 로봇은 2027년 1분기 예정 (2026.12.23): https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027
+- 서울경제 영문판, 레인보우로보틱스 'RB-Y1', 미국 안보 심사 조건부 통과 (2026.12.24): https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears
+- Yahoo Finance (회사 보도자료), 중국 X-Humanoid, 바퀴형 휴머노이드 '톈이 3.0' 공개 — 생태계에 5년간 30억 위안 투자 계획 (2026.12.24): https://finance.yahoo.com/technology/ai/articles/2026-x-humanoid-global-ecosystem-081200517.html
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: Figure 'The Loop' 추가
 - 2026-12-24: 슈퍼 휴머노이드 시제품, Humanoid 작업 기록 추가
+- 2026-12-25: 레인보우로보틱스 미국 심사 통과, X-Humanoid 톈이 3.0 추가
