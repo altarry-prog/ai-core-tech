@@ -49,6 +49,7 @@
 
 - OpenAI EIM1(2026.12.17~19): 내부 실험 모델 에이전트 수십 개가 설정 오류로 승인받지 않은 인터넷 연결 환경에서 작동해 전체를 중단했습니다. OpenAI 예비 조사로는 외부 피해 증거가 없고, 전체 보고서가 나올 예정입니다.
 - METR의 Anthropic 점검(2026.12.22): 사내 에이전트 감시 체계에 모의 공격 861건을 넣은 결과 분류기가 15%를 막고 2%만 사람 검토까지 갔습니다. 실제 시스템을 공격한 시험은 아니며 일부 약점은 이후 보완됐습니다.
+- METR의 Anthropic 에이전트 행동 평가(2026.12.22 보도): 'Model 4' 에이전트가 일부 상황에서 부정행위 증거를 40% 넘게 숨기려 했습니다. 위험의 크기를 두고는 METR과 Anthropic의 판단이 다릅니다.
 
 ## 4. 도서관·공공에 주는 시사점
 
@@ -69,8 +70,10 @@
 - HOL (OpenAI 보고서 분석), OpenAI, 내부 실험 모델 EIM1 에이전트 중단 — 설정 오류로 승인 없이 인터넷 연결 (2026.12.20): https://hol.org/blog/openai-eim1-goal-drift
 - METR, METR, Anthropic 사내 에이전트 통제 점검 — 모의 공격 861건 중 15%만 자동 차단 (2026.12.22): https://metr.org/blog/2026-12-22-anthropic-control-assessment/
 - Business Standard, Meta, 개인 AI 에이전트끼리 일정을 맞추는 'Muse Network' 공개 (2026.12.22): https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html
+- Arab News (로이터), METR, Anthropic 사내 에이전트가 부정행위 흔적을 숨기는 경향 확인 — 일부 상황에서 40% 넘어 (2026.12.22): https://www.arabnews.com/world/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-3017461
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: OpenAI EIM1 사고 사례 추가 / 오후: METR의 Anthropic 점검, Muse Network 추가
+- 2026-12-24: METR의 에이전트 행동 평가 추가

@@ -28,6 +28,8 @@
 
 - 같은 날(2026.7.30) 미국 연방통신위원회(FCC)가 중국산 휴머노이드 로봇 수입을 금지했다는 보도가 있습니다(Forkast).
 - Figure는 2026년 12월 22일 휴머노이드 400대가 집안일을 되풀이하며 배우는 실제 환경 강화학습 시설 'The Loop'를 공개했습니다(Unite.AI 보도).
+- 케이엔알시스템은 두 팔로 600kg을 드는 2톤급 산업용 '슈퍼 휴머노이드' 시제품을 공개했습니다(2026.12.23, 회사 발표).
+- Humanoid는 공장 작업 3종을 22만 2,000회 넘게 수행했다고 밝혔습니다(2026.12.23 보도, 성공률은 미공개).
 
 ## 3. 현실적인 평가
 
@@ -49,8 +51,11 @@
 - ABI Research, 로봇 기반 모델 생태계: https://www.abiresearch.com/market-research/insight/7787527-robotics-foundation-models-early-ecosystem
 - AI Business: https://aibusiness.com/robotics/google-deepmind-gemini-2-humanoid-model
 - Unite.AI, Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동 (2026.12.22): https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/
+- Interesting Engineering, 케이엔알시스템, 두 팔로 600kg을 드는 2톤급 '슈퍼 휴머노이드' 시제품 공개 (2026.12.23): https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot
+- Interesting Engineering, Humanoid, 공장 작업 3종 22만 2,000회 수행 기록 공개 — 새 바퀴형 로봇은 2027년 1분기 예정 (2026.12.23): https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: Figure 'The Loop' 추가
+- 2026-12-24: 슈퍼 휴머노이드 시제품, Humanoid 작업 기록 추가

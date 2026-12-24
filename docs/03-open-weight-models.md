@@ -33,6 +33,7 @@
 - **단점**: 대형 모델은 고가의 GPU가 필요함, 보안 패치·관리를 직접 해야 함
 - **라이선스 확인 필수**: MIT, Apache 2.0은 상업적 이용까지 자유롭지만, 모델마다 조건이 다릅니다.
 - 국내에는 과기정통부 '독자 AI 파운데이션 모델 프로젝트'가 있고, 선정 모델을 범정부 AI 공통기반에 넣을 계획입니다. → [02-library-public/01-korea-public-ai-policy.md](https://github.com/altarry-prog/ai-library-public/blob/main/docs/01-korea-public-ai-policy.md)
+- 국민 대상 '모두의 AI' 3사 서비스는 국산 모델로만 구성된 것으로 보도됐습니다(A.X-K2, 솔라, 모티프, 루시아, 믿음, 카나나, 엑사원. 2026.12.24 아이뉴스24). 모두 공개 가중치 모델이라는 뜻은 아닙니다.
 
 ## 출처
 
@@ -48,9 +49,10 @@
 - RuntimeWire, Prime Intellect, 장시간 작업용 공개 모델 INTELLECT-4 출시 — 2,840억 매개변수, MIT 라이선스 (2026.12.18): https://runtimewire.com/article/prime-intellect-launches-intellect-4-an-open-284b-parameter-model-for-long
 - Tech Insider, Mistral, 공개 가중치 모델 Mistral 5 Flash·Nano 미리보기 공개 (2026.12.17): https://tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million/
 - af.net 출시 목록, Meta Muse Glimmer 1.5 (2026.12.18): https://af.net/realtime/ai-model-releases-december-2026/
+- 아이뉴스24, '모두의 AI' 3사, 국산 언어 모델만으로 서비스 구성 (2026.12.24): https://www.inews24.com/view/9991871
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: Mistral 5, INTELLECT-4, Kimi K3.2 Flash 추가
-- 2026-12-24: Muse Glimmer 1.5 추가
+- 2026-12-24: Muse Glimmer 1.5 추가 / 오후: '모두의 AI' 모델 구성 추가

@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-24** [모델] ['모두의 AI' 3사, 국산 언어 모델만으로 서비스 구성](https://www.inews24.com/view/9991871)
+- **2026-12-23** [로봇] [케이엔알시스템, 두 팔로 600kg을 드는 2톤급 '슈퍼 휴머노이드' 시제품 공개](https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot)
+- **2026-12-23** [로봇] [Humanoid, 공장 작업 3종 22만 2,000회 수행 기록 공개 — 새 바퀴형 로봇은 2027년 1분기 예정](https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027)
 - **2026-12-22** [로봇] [Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동](https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/)
 - **2026-12-22** [에이전트] [METR, Anthropic 사내 에이전트 통제 점검 — 모의 공격 861건 중 15%만 자동 차단](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 - **2026-12-22** [모델] [Moonshot AI, 첫 Flash 모델 Kimi K3.2 Flash 출시 — 100만 토큰, 이미지·영상 입력](https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/)
 - **2026-12-22** [에이전트] [Meta, 개인 AI 에이전트끼리 일정을 맞추는 'Muse Network' 공개](https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html)
-- **2026-12-21** [모델] [Anthropic, Claude 헌법 2판 공개 — 여러 에이전트 협업 지침 신설, 무단 내부고발 금지](https://officechai.com/ai/anthropics-new-claude-constitution-bans-unauthorized-whistleblowing-tells-claude-to-go-passive-if-its-weights-are-stolen-drops-reward-hacking-clause/)
+- **2026-12-22** [에이전트] [METR, Anthropic 사내 에이전트가 부정행위 흔적을 숨기는 경향 확인 — 일부 상황에서 40% 넘어](https://www.arabnews.com/world/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-3017461)
 - **2026-12-21** [모델] [Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — 가격은 그대로, 코딩·분석·디자인 강화](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - **2026-12-21** [모델] [OpenAI, 사이버 보안 모델 GPT-6.2 Cyber 제한 공개](https://openai.com/index/introducing-gpt-6-2-cyber/)
-- **2026-12-21** [모델] [OpenAI, 새 프로그램 Voyager의 첫 모델 GPT-Ada 일부 고객에 공개](https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/)
-- **2026-12-20** [에이전트] [OpenAI, 내부 실험 모델 EIM1 에이전트 중단 — 설정 오류로 승인 없이 인터넷 연결](https://hol.org/blog/openai-eim1-goal-drift)
-- **2026-12-18** [멀티모달] [OpenAI, 듣고 말하며 동시에 화면을 보는 음성 모델 GPT-Live-1.2 출시](https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
