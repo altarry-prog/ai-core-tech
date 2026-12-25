@@ -3,13 +3,14 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-25
+- **마지막 갱신**: 2026-12-26
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-25** [로봇] [Unitree, 휴머노이드 G1-D를 중국 자동차 시트 부품 생산라인에서 시험](https://dailyaibrief.com/news/unitree-g1-d-humanoids-car-parts-production-line-QXyjGK20)
 - **2026-12-24** [모델] ['모두의 AI' 3사, 국산 언어 모델만으로 서비스 구성](https://www.inews24.com/view/9991871)
 - **2026-12-24** [오픈모델] [텐센트, 컴퓨터 사용을 강화한 공개 가중치 모델 Hy4.1 flash 공개](https://huggingface.co/tencent/Hy4.1-flash)
 - **2026-12-24** [로봇] [레인보우로보틱스 'RB-Y1', 미국 안보 심사 조건부 통과](https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears)
@@ -18,8 +19,7 @@
 - **2026-12-23** [로봇] [Humanoid, 공장 작업 3종 22만 2,000회 수행 기록 공개 — 새 바퀴형 로봇은 2027년 1분기 예정](https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027)
 - **2026-12-23** [오픈모델] [Z.ai, 7,540억 매개변수 공개 가중치 모델 GLM-5.4 공개 — 가운데 층을 두 번 돌리는 '루프' 구조](https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/)
 - **2026-12-23** [에이전트] [Microsoft, AI 에이전트로 금융기관 주소 25곳을 노린 공격 기록 분석 — 모델 비용 약 30달러](https://casrai.org/news/microsoft-attacker-ai-agent-chats-30-dollar-cost-2026)
-- **2026-12-22** [로봇] [Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동](https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/)
-- **2026-12-22** [에이전트] [METR, Anthropic 사내 에이전트 통제 점검 — 모의 공격 861건 중 15%만 자동 차단](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- **2026-12-23** [표준] [베이징 로봇산업협회, 휴머노이드 지형 이동 시험·로봇 배터리 단체표준 22건 작성 시작](https://dailyaibrief.com/news/beijing-robotics-22-standards-humanoid-terrain-batteries-YyoAFMNX)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

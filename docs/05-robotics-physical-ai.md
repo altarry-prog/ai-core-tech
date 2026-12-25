@@ -32,6 +32,8 @@
 - Humanoid는 공장 작업 3종을 22만 2,000회 넘게 수행했다고 밝혔습니다(2026.12.23 보도, 성공률은 미공개).
 - 레인보우로보틱스 RB-Y1이 미국 전쟁부의 조건부 승인을 받아 FCC 안보 위협 장비 목록에서 빠졌습니다(2026.12.23 현지 시간). FCC 최종 인증은 남아 있습니다.
 - 중국 X-Humanoid는 바퀴형 휴머노이드 '톈이 3.0'을 공개하고 5년간 30억 위안 규모의 생태계 지원 계획을 밝혔습니다(2026.12.24, 회사 발표).
+- Unitree는 휴머노이드 G1-D를 중국 자동차 시트 부품 업체의 생산라인에서 예비 시험했다고 밝혔습니다(2026.12.25 보도, 로봇 대수와 생산성 수치는 미공개).
+- 베이징 로봇산업협회가 휴머노이드 지형 이동 시험과 로봇 배터리·충전기에 관한 단체표준 22건을 쓰기 시작했습니다(2026.12.23 발표, 초안 단계).
 
 ## 3. 현실적인 평가
 
@@ -57,6 +59,8 @@
 - Interesting Engineering, Humanoid, 공장 작업 3종 22만 2,000회 수행 기록 공개 — 새 바퀴형 로봇은 2027년 1분기 예정 (2026.12.23): https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027
 - 서울경제 영문판, 레인보우로보틱스 'RB-Y1', 미국 안보 심사 조건부 통과 (2026.12.24): https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears
 - Yahoo Finance (회사 보도자료), 중국 X-Humanoid, 바퀴형 휴머노이드 '톈이 3.0' 공개 — 생태계에 5년간 30억 위안 투자 계획 (2026.12.24): https://finance.yahoo.com/technology/ai/articles/2026-x-humanoid-global-ecosystem-081200517.html
+- AI Brief, Unitree, 휴머노이드 G1-D를 중국 자동차 시트 부품 생산라인에서 시험 (2026.12.25): https://dailyaibrief.com/news/unitree-g1-d-humanoids-car-parts-production-line-QXyjGK20
+- AI Brief, 베이징 로봇산업협회, 휴머노이드 지형 이동 시험·로봇 배터리 단체표준 22건 작성 시작 (2026.12.23): https://dailyaibrief.com/news/beijing-robotics-22-standards-humanoid-terrain-batteries-YyoAFMNX
 
 ## 업데이트 기록
 
@@ -64,3 +68,4 @@
 - 2026-12-23: Figure 'The Loop' 추가
 - 2026-12-24: 슈퍼 휴머노이드 시제품, Humanoid 작업 기록 추가
 - 2026-12-25: 레인보우로보틱스 미국 심사 통과, X-Humanoid 톈이 3.0 추가
+- 2026-12-26: Unitree G1-D 공장 시험, 베이징 로봇 단체표준 추가
