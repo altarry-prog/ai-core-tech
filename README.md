@@ -17,9 +17,9 @@
 - **2026-12-23** [로봇] [케이엔알시스템, 두 팔로 600kg을 드는 2톤급 '슈퍼 휴머노이드' 시제품 공개](https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot)
 - **2026-12-23** [로봇] [Humanoid, 공장 작업 3종 22만 2,000회 수행 기록 공개 — 새 바퀴형 로봇은 2027년 1분기 예정](https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027)
 - **2026-12-23** [오픈모델] [Z.ai, 7,540억 매개변수 공개 가중치 모델 GLM-5.4 공개 — 가운데 층을 두 번 돌리는 '루프' 구조](https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/)
+- **2026-12-23** [에이전트] [Microsoft, AI 에이전트로 금융기관 주소 25곳을 노린 공격 기록 분석 — 모델 비용 약 30달러](https://casrai.org/news/microsoft-attacker-ai-agent-chats-30-dollar-cost-2026)
 - **2026-12-22** [로봇] [Figure, 휴머노이드 400대로 실제 환경 강화학습 시설 'The Loop' 가동](https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/)
 - **2026-12-22** [에이전트] [METR, Anthropic 사내 에이전트 통제 점검 — 모의 공격 861건 중 15%만 자동 차단](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
-- **2026-12-22** [모델] [Moonshot AI, 첫 Flash 모델 Kimi K3.2 Flash 출시 — 100만 토큰, 이미지·영상 입력](https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

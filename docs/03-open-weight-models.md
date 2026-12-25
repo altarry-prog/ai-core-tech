@@ -16,6 +16,8 @@
 | Mistral 5 Flash / Nano | Mistral AI | 2026.12.17 미리보기 | Flash: 4,220억 매개변수(활성 약 240억), Nano: 950억(활성 약 70억). 둘 다 100만 토큰. 변형 MIT 라이선스라 조건 확인 필요 |
 | INTELLECT-4 | Prime Intellect | 2026.12.18 | 2,840억 매개변수(활성 130억), 100만 토큰, MIT. DeepSeek V4 Flash 기반 추가 학습 |
 | Muse Glimmer 1.5 | Meta | 2026.12.18 | 300억 매개변수(밀집형), 약 105만 토큰, Apache 2.0 |
+| Nemotron-Labs Cascade-3 | NVIDIA | 2026.12.18 | 300억 매개변수(활성 약 30억), 약 105만 토큰, 코딩 에이전트용. OpenMDW 1.1 라이선스 |
+| Dory2.0 4B | NVIDIA | 2026.12.22 | 40억 매개변수, 최대 25만 6천 토큰, 영어 전용. 층 묶음을 1~4번 되풀이하는 루프 구조. OpenMDW 1.1 라이선스 |
 | Kimi K3.2 Flash | Moonshot AI | 2026.12.22 (가중치는 공개 예정) | 100만 토큰, 이미지·영상 입력. 대량·빠른 응답용 소형 모델 |
 | GLM-5.4 | Z.ai(Zhipu) | 2026.12.23 | 7,540억 매개변수, 최대 100만 토큰. 가운데 28개 층을 두 번 통과시키는 루프 구조. 자체 라이선스(상업 이용 가능, 대형 API 사업자는 조건 있음) |
 | Hy4.1 flash | 텐센트 | 2026.12.24 | 2,200억 매개변수(활성 약 120억), 약 105만 토큰, 이미지 입력. 자체 라이선스라 조건 확인 필요 |
@@ -54,10 +56,12 @@
 - 아이뉴스24, '모두의 AI' 3사, 국산 언어 모델만으로 서비스 구성 (2026.12.24): https://www.inews24.com/view/9991871
 - Neurohive, Z.ai, 7,540억 매개변수 공개 가중치 모델 GLM-5.4 공개 — 가운데 층을 두 번 돌리는 '루프' 구조 (2026.12.23): https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/
 - Tencent (Hugging Face), 텐센트, 컴퓨터 사용을 강화한 공개 가중치 모델 Hy4.1 flash 공개 (2026.12.24): https://huggingface.co/tencent/Hy4.1-flash
+- NVIDIA (Hugging Face), NVIDIA, 층을 되풀이해 성능을 올리는 40억 매개변수 모델 Dory2.0 공개 (2026.12.22): https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+- Neurohive, NVIDIA, 코딩 에이전트용 공개 모델 Nemotron-Labs Cascade-3 공개 (2026.12.18): https://neurohive.io/en/news/nemotron-labs-cascade-3-nvidia-open-coding-model/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-23: Mistral 5, INTELLECT-4, Kimi K3.2 Flash 추가
 - 2026-12-24: Muse Glimmer 1.5 추가 / 오후: '모두의 AI' 모델 구성 추가
-- 2026-12-25: GLM-5.4, Hy4.1 flash 추가
+- 2026-12-25: GLM-5.4, Hy4.1 flash 추가 / 오후: Cascade-3, Dory2.0 추가
