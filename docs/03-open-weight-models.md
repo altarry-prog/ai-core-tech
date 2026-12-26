@@ -21,6 +21,7 @@
 | Kimi K3.2 Flash | Moonshot AI | 2026.12.22 (가중치는 공개 예정) | 100만 토큰, 이미지·영상 입력. 대량·빠른 응답용 소형 모델 |
 | GLM-5.4 | Z.ai(Zhipu) | 2026.12.23 | 7,540억 매개변수, 최대 100만 토큰. 가운데 28개 층을 두 번 통과시키는 루프 구조. 자체 라이선스(상업 이용 가능, 대형 API 사업자는 조건 있음) |
 | Hy4.1 flash | 텐센트 | 2026.12.24 | 2,200억 매개변수(활성 약 120억), 약 105만 토큰, 이미지 입력. 자체 라이선스라 조건 확인 필요 |
+| Ling-3.3-flash | 앤트그룹(inclusionAI) | 2026.12.25 | 5,600억 매개변수(활성 약 250억), 100만 토큰, 이미지·영상 입력. MIT 라이선스 |
 
 - 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
 - 스위스는 유럽 저작권법을 지키도록 설계한 국가 공개 모델 **Apertus**를 운영합니다(1.5판 2026.7). 'AI 주권' 사례로 자주 언급됩니다.
@@ -58,6 +59,7 @@
 - Tencent (Hugging Face), 텐센트, 컴퓨터 사용을 강화한 공개 가중치 모델 Hy4.1 flash 공개 (2026.12.24): https://huggingface.co/tencent/Hy4.1-flash
 - NVIDIA (Hugging Face), NVIDIA, 층을 되풀이해 성능을 올리는 40억 매개변수 모델 Dory2.0 공개 (2026.12.22): https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
 - Neurohive, NVIDIA, 코딩 에이전트용 공개 모델 Nemotron-Labs Cascade-3 공개 (2026.12.18): https://neurohive.io/en/news/nemotron-labs-cascade-3-nvidia-open-coding-model/
+- Tech Daily Times, 앤트그룹 Ling-3.3-flash (2026.12.26): https://techdailytimes.com/ling-3-3-flash-goes-open-weight-ants-560b-mit-model-25b-active-1m-context/
 
 ## 업데이트 기록
 
@@ -65,3 +67,4 @@
 - 2026-12-23: Mistral 5, INTELLECT-4, Kimi K3.2 Flash 추가
 - 2026-12-24: Muse Glimmer 1.5 추가 / 오후: '모두의 AI' 모델 구성 추가
 - 2026-12-25: GLM-5.4, Hy4.1 flash 추가 / 오후: Cascade-3, Dory2.0 추가
+- 2026-12-27: Ling-3.3-flash 추가

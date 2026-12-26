@@ -34,6 +34,8 @@
 - 중국 X-Humanoid는 바퀴형 휴머노이드 '톈이 3.0'을 공개하고 5년간 30억 위안 규모의 생태계 지원 계획을 밝혔습니다(2026.12.24, 회사 발표).
 - Unitree는 휴머노이드 G1-D를 중국 자동차 시트 부품 업체의 생산라인에서 예비 시험했다고 밝혔습니다(2026.12.25 보도, 로봇 대수와 생산성 수치는 미공개).
 - 베이징 로봇산업협회가 휴머노이드 지형 이동 시험과 로봇 배터리·충전기에 관한 단체표준 22건을 쓰기 시작했습니다(2026.12.23 발표, 초안 단계).
+- 유비테크는 스스로 학습을 되풀이하는 틀 'Thinker-RSI'로 휴머노이드 Walker C1의 집어 옮기기 성공률이 6%에서 44%로 올랐다고 밝혔습니다(2026.12.20, 회사 발표, 소규모 시험).
+- Light Origins는 처음 보는 로봇 팔 3종에서 추가 학습 없이 43.8% 성공했다는 조작 모델 'LightManip-0'를 공개했습니다(2026.12.24, 디지털 트윈 평가).
 
 ## 3. 현실적인 평가
 
@@ -61,6 +63,8 @@
 - Yahoo Finance (회사 보도자료), 중국 X-Humanoid, 바퀴형 휴머노이드 '톈이 3.0' 공개 — 생태계에 5년간 30억 위안 투자 계획 (2026.12.24): https://finance.yahoo.com/technology/ai/articles/2026-x-humanoid-global-ecosystem-081200517.html
 - AI Brief, Unitree, 휴머노이드 G1-D를 중국 자동차 시트 부품 생산라인에서 시험 (2026.12.25): https://dailyaibrief.com/news/unitree-g1-d-humanoids-car-parts-production-line-QXyjGK20
 - AI Brief, 베이징 로봇산업협회, 휴머노이드 지형 이동 시험·로봇 배터리 단체표준 22건 작성 시작 (2026.12.23): https://dailyaibrief.com/news/beijing-robotics-22-standards-humanoid-terrain-batteries-YyoAFMNX
+- QbitAI, 유비테크 Thinker-RSI (2026.12.20): https://www.qbitai.com/2026/12/518015.html
+- RobotToday 주간 정리, LightManip-0 (2026.12.24): https://robottoday.com/article/robottoday-weekly-december-21-25-2026
 
 ## 업데이트 기록
 
@@ -69,3 +73,4 @@
 - 2026-12-24: 슈퍼 휴머노이드 시제품, Humanoid 작업 기록 추가
 - 2026-12-25: 레인보우로보틱스 미국 심사 통과, X-Humanoid 톈이 3.0 추가
 - 2026-12-26: Unitree G1-D 공장 시험, 베이징 로봇 단체표준 추가
+- 2026-12-27: 유비테크 Thinker-RSI, LightManip-0 추가
