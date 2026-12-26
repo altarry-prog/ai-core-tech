@@ -10,6 +10,7 @@
 - **실시간 양방향(full-duplex) 모델 (2026.12.16~18)**: Google Gemini Live Duplex 1, Thinking Machines Inkling Interaction, OpenAI GPT-Live-1.2가 잇따라 나왔습니다. 듣는 동시에 말하고, GPT-Live-1.2는 영상과 휴대전화 화면도 함께 봅니다.
 - **Mistral Voxtral 3.1 (2026.12.21, 미리보기)**: 받아쓰기 3종과 음성 합성 1종. 녹음 받아쓰기는 54개 언어를 지원하고 말하는 사람을 구분합니다. 가중치는 비공개입니다.
 - **Zyphra ZONOS3-Small (2026.12.22)**: 음성 합성·받아쓰기·소리 이해를 한 모델로 묶은 공개 가중치 모델입니다(Apache 2.0). 서버용 크기입니다.
+- **ChatGPT·Codex 소리 생성 (2026.12.23)**: 글 설명으로 효과음, 배경음, 연주곡, 말소리를 스테레오로 만듭니다. 유료 요금제에 차례로 적용되며 API는 아직 없습니다.
 
 ## 2. 영상 생성 모델 지형 (2026)
 
@@ -54,9 +55,11 @@
 - LavX News, GPT-Live-1.2와 실시간 양방향 모델 (2026.12.18): https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days
 - newaimodels.org 출시 목록, Mistral, 음성 모델 묶음 Voxtral 3.1 공개 — 받아쓰기 3종과 음성 합성 1종 (2026.12.21): https://newaimodels.org/releases/2026-12
 - HOL, Zyphra, 음성 합성·받아쓰기·소리 이해를 합친 공개 모델 ZONOS3-Small 공개 (2026.12.22): https://hol.org/blog/zyphra-zonos3-small
+- Releasebot, OpenAI 릴리스 노트 모음 (2026.12.23): https://releasebot.io/updates/openai
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-24: GPT-Live-1.2 등 실시간 양방향 모델 추가
 - 2026-12-25: Mistral Voxtral 3.1 추가 / 오후: Zyphra ZONOS3-Small 추가
+- 2026-12-26: ChatGPT 소리 생성 추가

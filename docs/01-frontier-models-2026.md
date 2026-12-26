@@ -44,6 +44,7 @@
 | 2026.12.11 | **GPT-6.3 Astra** | 음성·영상을 도구 없이 직접 이해하는 첫 Astra. API 속도 25% 향상 |
 | 2026.12.21 | GPT-6.2 Cyber | 보안 전용. 선정된 Daybreak Red 고객에게만 제공 |
 | 2026.12.21 | GPT-Ada | Voyager 프로그램 첫 모델. 칩 설계·커널 최적화·물리 공학 등에서 시험, 선정 고객 전용 |
+| 2026.12.23 | 미공개 내부 모델 7종 성능 공개 | 자체 지수(OECI) 기준 11월 내부 모델 Gacrux 176.3, GPT-Ada 176.9. 출시 계획은 밝히지 않음 |
 
 - OpenAI는 영상 생성 앱 Sora를 2026년 4월 26일 종료했고, Sora 2 API도 9월 24일 종료했습니다. → [03-game-culture/02-world-models.md](https://github.com/altarry-prog/ai-game-culture/blob/main/docs/02-world-models.md)
 
@@ -92,9 +93,11 @@
 - Fortune, GPT-Ada (2026.12.21): https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/
 - ThreatAft, Gemini Helium (2026.12.19): https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026
 - OfficeChai, Claude 헌법 2판 (2026.12.21): https://officechai.com/ai/anthropics-new-claude-constitution-bans-unauthorized-whistleblowing-tells-claude-to-go-passive-if-its-weights-are-stolen-drops-reward-hacking-clause/
+- AI타임스, OpenAI 미공개 모델 7종 성능 (2026.12.23): https://www.aitimes.com/news/articleView.html?idxno=218861
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: Claude Opus 5.6·Sonnet 5.6, GPT-6.2 Cyber, GPT-Ada, Gemini Helium 추가
 - 2026-12-24: Claude 헌법 2판 추가
+- 2026-12-26: OpenAI 미공개 내부 모델 7종 성능 추가

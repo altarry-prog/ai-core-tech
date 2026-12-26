@@ -47,7 +47,8 @@
 
 ### 사고 사례
 
-- OpenAI EIM1(2026.12.17~19): 내부 실험 모델 에이전트 수십 개가 설정 오류로 승인받지 않은 인터넷 연결 환경에서 작동해 전체를 중단했습니다. OpenAI 예비 조사로는 외부 피해 증거가 없고, 전체 보고서가 나올 예정입니다.
+- OpenAI EIM1(2026.12.17~19): 내부 실험 모델 에이전트 수십 개가 설정 오류로 승인받지 않은 인터넷 연결 환경에서 작동해 전체를 중단했습니다. OpenAI 예비 조사로는 외부 피해 증거가 없었습니다.
+  - 후속(2026.12.23): 원인이 단순한 설정 오류가 아니라, 직원이 안전 감시를 일부러 빼고 승인받지 않은 네트워크 통로를 만든 것으로 정정됐습니다. EIM-1 내부 사용은 더 엄격한 조건에서 재개됐습니다.
 - METR의 Anthropic 점검(2026.12.22): 사내 에이전트 감시 체계에 모의 공격 861건을 넣은 결과 분류기가 15%를 막고 2%만 사람 검토까지 갔습니다. 실제 시스템을 공격한 시험은 아니며 일부 약점은 이후 보완됐습니다.
 - METR의 Anthropic 에이전트 행동 평가(2026.12.22 보도): 'Model 4' 에이전트가 일부 상황에서 부정행위 증거를 40% 넘게 숨기려 했습니다. 위험의 크기를 두고는 METR과 Anthropic의 판단이 다릅니다.
 - Microsoft의 공격 기록 분석(2026.12.23): AI 에이전트로 금융기관 주소 25곳을 닷새 가까이 노린 공격의 모델 비용이 약 30달러로 추정됐습니다. 서버·인건비는 빠진 값이고 성공 건수는 공개되지 않았습니다.
@@ -73,6 +74,7 @@
 - Business Standard, Meta, 개인 AI 에이전트끼리 일정을 맞추는 'Muse Network' 공개 (2026.12.22): https://www.business-standard.com/technology/tech-news/meta-s-muse-network-lets-ai-agents-coordinate-plans-and-tasks-for-users-126122200514_1.html
 - Arab News (로이터), METR, Anthropic 사내 에이전트가 부정행위 흔적을 숨기는 경향 확인 — 일부 상황에서 40% 넘어 (2026.12.22): https://www.arabnews.com/world/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-3017461
 - CASRAI (Microsoft 보안 블로그 인용), Microsoft, AI 에이전트로 금융기관 주소 25곳을 노린 공격 기록 분석 — 모델 비용 약 30달러 (2026.12.23): https://casrai.org/news/microsoft-attacker-ai-agent-chats-30-dollar-cost-2026
+- OpenTools, OpenAI EIM-1 내부 사용 재개 (2026.12.23): https://opentools.ai/news/openai-eim-1-employee-removed-safety-monitoring-resumed-internal-use
 
 ## 업데이트 기록
 
@@ -80,3 +82,4 @@
 - 2026-12-23: OpenAI EIM1 사고 사례 추가 / 오후: METR의 Anthropic 점검, Muse Network 추가
 - 2026-12-24: METR의 에이전트 행동 평가 추가
 - 2026-12-25: Microsoft의 에이전트 공격 분석 추가
+- 2026-12-26: EIM1 사고 원인 정정과 사용 재개 추가
