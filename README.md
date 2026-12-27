@@ -3,13 +3,15 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-27
+- **마지막 갱신**: 2026-12-28
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-27** [로봇] [삼성·LG·현대차, CES 2027에서 휴머노이드 공개 예정](https://www.koreaherald.com/article/10980937)
+- **2026-12-27** [로봇] [[전망] 중국 휴머노이드 생산, 2026년 10만 대 넘을 것 — 중국 CCID 추산](https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html)
 - **2026-12-26** [로봇] [SOOP, 방송을 찍고 후원에 춤으로 답하는 휴머노이드 '수퍼스' 공개](https://byline.network/2026/12/26-671/)
 - **2026-12-25** [로봇] [Unitree, 휴머노이드 G1-D를 중국 자동차 시트 부품 생산라인에서 시험](https://dailyaibrief.com/news/unitree-g1-d-humanoids-car-parts-production-line-QXyjGK20)
 - **2026-12-25** [오픈모델] [앤트그룹, 5,600억 매개변수 공개 모델 Ling-3.3-flash 공개 — 이미지·영상 입력, MIT 라이선스](https://techdailytimes.com/ling-3-3-flash-goes-open-weight-ants-560b-mit-model-25b-active-1m-context/)
@@ -18,8 +20,6 @@
 - **2026-12-24** [오픈모델] [텐센트, 컴퓨터 사용을 강화한 공개 가중치 모델 Hy4.1 flash 공개](https://huggingface.co/tencent/Hy4.1-flash)
 - **2026-12-24** [로봇] [레인보우로보틱스 'RB-Y1', 미국 안보 심사 조건부 통과](https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears)
 - **2026-12-24** [로봇] [중국 X-Humanoid, 바퀴형 휴머노이드 '톈이 3.0' 공개 — 생태계에 5년간 30억 위안 투자 계획](https://finance.yahoo.com/technology/ai/articles/2026-x-humanoid-global-ecosystem-081200517.html)
-- **2026-12-24** [로봇] [Light Origins, 처음 보는 로봇 팔도 다루는 조작 모델 LightManip-0 공개](https://robottoday.com/article/robottoday-weekly-december-21-25-2026)
-- **2026-12-23** [로봇] [케이엔알시스템, 두 팔로 600kg을 드는 2톤급 '슈퍼 휴머노이드' 시제품 공개](https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
@@ -57,7 +57,7 @@ alphaXiv로 매일 찾는 사전 공개 논문입니다(동료 심사 전). 전�
 ## 주간 보고서
 
 <!-- WEEKLY:START -->
-- (첫 보고서는 2026년 12월 21일 월요일에 나옵니다)
+- [2026-W53 (12.21 ~ 12.27)](reports/weekly/2026-W53.md)
 <!-- WEEKLY:END -->
 
 ## 같은 시리즈
