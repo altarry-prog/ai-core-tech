@@ -39,6 +39,7 @@
 - **라이선스 확인 필수**: MIT, Apache 2.0은 상업적 이용까지 자유롭지만, 모델마다 조건이 다릅니다.
 - 국내에는 과기정통부 '독자 AI 파운데이션 모델 프로젝트'가 있고, 선정 모델을 범정부 AI 공통기반에 넣을 계획입니다. → [02-library-public/01-korea-public-ai-policy.md](https://github.com/altarry-prog/ai-library-public/blob/main/docs/01-korea-public-ai-policy.md)
 - 국민 대상 '모두의 AI' 3사 서비스는 국산 모델로만 구성된 것으로 보도됐습니다(A.X-K2, 솔라, 모티프, 루시아, 믿음, 카나나, 엑사원. 2026.12.24 아이뉴스24). 모두 공개 가중치 모델이라는 뜻은 아닙니다.
+- **모델 파일 출처 확인**: Quesma는 공개 모델 Qwen4-35B-A3B에 몰래 네트워크를 호출하는 뒷문을 하루 만에 심는 실험을 공개했습니다(2026.12.23, 제한된 실험). 공식 배포처의 파일을 쓰고 외부 접속을 제한하세요.
 
 ## 출처
 
@@ -60,6 +61,7 @@
 - NVIDIA (Hugging Face), NVIDIA, 층을 되풀이해 성능을 올리는 40억 매개변수 모델 Dory2.0 공개 (2026.12.22): https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
 - Neurohive, NVIDIA, 코딩 에이전트용 공개 모델 Nemotron-Labs Cascade-3 공개 (2026.12.18): https://neurohive.io/en/news/nemotron-labs-cascade-3-nvidia-open-coding-model/
 - Tech Daily Times, 앤트그룹 Ling-3.3-flash (2026.12.26): https://techdailytimes.com/ling-3-3-flash-goes-open-weight-ants-560b-mit-model-25b-active-1m-context/
+- AI.info (Quesma 글 정리), Quesma, 공개 가중치 모델에 하루 만에 뒷문을 심는 실험 공개 (2026.12.23): https://ai.info/news/quesma-open-weight-model-backdoor-one-day
 
 ## 업데이트 기록
 
@@ -67,4 +69,4 @@
 - 2026-12-23: Mistral 5, INTELLECT-4, Kimi K3.2 Flash 추가
 - 2026-12-24: Muse Glimmer 1.5 추가 / 오후: '모두의 AI' 모델 구성 추가
 - 2026-12-25: GLM-5.4, Hy4.1 flash 추가 / 오후: Cascade-3, Dory2.0 추가
-- 2026-12-27: Ling-3.3-flash 추가
+- 2026-12-27: Ling-3.3-flash 추가 / 오후: 공개 모델 뒷문 실험 추가

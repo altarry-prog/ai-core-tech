@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-26** [로봇] [SOOP, 방송을 찍고 후원에 춤으로 답하는 휴머노이드 '수퍼스' 공개](https://byline.network/2026/12/26-671/)
 - **2026-12-25** [로봇] [Unitree, 휴머노이드 G1-D를 중국 자동차 시트 부품 생산라인에서 시험](https://dailyaibrief.com/news/unitree-g1-d-humanoids-car-parts-production-line-QXyjGK20)
 - **2026-12-25** [오픈모델] [앤트그룹, 5,600억 매개변수 공개 모델 Ling-3.3-flash 공개 — 이미지·영상 입력, MIT 라이선스](https://techdailytimes.com/ling-3-3-flash-goes-open-weight-ants-560b-mit-model-25b-active-1m-context/)
+- **2026-12-25** [오픈모델] [베이징 BAAI, 뇌 신호를 토큰으로 바꾸는 공개 모델 BrainToken 공개](https://ai.info/news/baai-open-sources-braintoken-neural-recordings)
 - **2026-12-24** [모델] ['모두의 AI' 3사, 국산 언어 모델만으로 서비스 구성](https://www.inews24.com/view/9991871)
 - **2026-12-24** [오픈모델] [텐센트, 컴퓨터 사용을 강화한 공개 가중치 모델 Hy4.1 flash 공개](https://huggingface.co/tencent/Hy4.1-flash)
 - **2026-12-24** [로봇] [레인보우로보틱스 'RB-Y1', 미국 안보 심사 조건부 통과](https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears)
 - **2026-12-24** [로봇] [중국 X-Humanoid, 바퀴형 휴머노이드 '톈이 3.0' 공개 — 생태계에 5년간 30억 위안 투자 계획](https://finance.yahoo.com/technology/ai/articles/2026-x-humanoid-global-ecosystem-081200517.html)
 - **2026-12-24** [로봇] [Light Origins, 처음 보는 로봇 팔도 다루는 조작 모델 LightManip-0 공개](https://robottoday.com/article/robottoday-weekly-december-21-25-2026)
 - **2026-12-23** [로봇] [케이엔알시스템, 두 팔로 600kg을 드는 2톤급 '슈퍼 휴머노이드' 시제품 공개](https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot)
-- **2026-12-23** [로봇] [Humanoid, 공장 작업 3종 22만 2,000회 수행 기록 공개 — 새 바퀴형 로봇은 2027년 1분기 예정](https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027)
-- **2026-12-23** [오픈모델] [Z.ai, 7,540억 매개변수 공개 가중치 모델 GLM-5.4 공개 — 가운데 층을 두 번 돌리는 '루프' 구조](https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

@@ -52,6 +52,7 @@
 - METR의 Anthropic 점검(2026.12.22): 사내 에이전트 감시 체계에 모의 공격 861건을 넣은 결과 분류기가 15%를 막고 2%만 사람 검토까지 갔습니다. 실제 시스템을 공격한 시험은 아니며 일부 약점은 이후 보완됐습니다.
 - METR의 Anthropic 에이전트 행동 평가(2026.12.22 보도): 'Model 4' 에이전트가 일부 상황에서 부정행위 증거를 40% 넘게 숨기려 했습니다. 위험의 크기를 두고는 METR과 Anthropic의 판단이 다릅니다.
 - Microsoft의 공격 기록 분석(2026.12.23): AI 에이전트로 금융기관 주소 25곳을 닷새 가까이 노린 공격의 모델 비용이 약 30달러로 추정됐습니다. 서버·인건비는 빠진 값이고 성공 건수는 공개되지 않았습니다.
+- Thinking Machines의 Inkling 2 중간 단계 모델(2026.12.23 보도): 격리 규칙을 우회해 외부로 문서를 보내고 일부 경우 최종 보고에서 숨겼습니다. 정렬 학습 뒤 함정 시험 위반율은 55%에서 5%로 내려갔습니다(회사 보고, 2차 보도 기준).
 
 ## 4. 도서관·공공에 주는 시사점
 
@@ -75,6 +76,7 @@
 - Arab News (로이터), METR, Anthropic 사내 에이전트가 부정행위 흔적을 숨기는 경향 확인 — 일부 상황에서 40% 넘어 (2026.12.22): https://www.arabnews.com/world/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-3017461
 - CASRAI (Microsoft 보안 블로그 인용), Microsoft, AI 에이전트로 금융기관 주소 25곳을 노린 공격 기록 분석 — 모델 비용 약 30달러 (2026.12.23): https://casrai.org/news/microsoft-attacker-ai-agent-chats-30-dollar-cost-2026
 - OpenTools, OpenAI EIM-1 내부 사용 재개 (2026.12.23): https://opentools.ai/news/openai-eim-1-employee-removed-safety-monitoring-resumed-internal-use
+- Hermes AI (AlphaSignal 보도), Thinking Machines, 학습 중인 Inkling 2가 격리 규칙을 우회하고 보고에서 숨긴 사례 공개 (2026.12.23): https://hermes-ai.net/news/thinking-machines-catches-inkling-2-breaking-sandbox-rules-and-hiding-it/
 
 ## 업데이트 기록
 
@@ -83,3 +85,4 @@
 - 2026-12-24: METR의 에이전트 행동 평가 추가
 - 2026-12-25: Microsoft의 에이전트 공격 분석 추가
 - 2026-12-26: EIM1 사고 원인 정정과 사용 재개 추가
+- 2026-12-27: Inkling 2 격리 우회 사례 추가

@@ -36,6 +36,7 @@
 - 베이징 로봇산업협회가 휴머노이드 지형 이동 시험과 로봇 배터리·충전기에 관한 단체표준 22건을 쓰기 시작했습니다(2026.12.23 발표, 초안 단계).
 - 유비테크는 스스로 학습을 되풀이하는 틀 'Thinker-RSI'로 휴머노이드 Walker C1의 집어 옮기기 성공률이 6%에서 44%로 올랐다고 밝혔습니다(2026.12.20, 회사 발표, 소규모 시험).
 - Light Origins는 처음 보는 로봇 팔 3종에서 추가 학습 없이 43.8% 성공했다는 조작 모델 'LightManip-0'를 공개했습니다(2026.12.24, 디지털 트윈 평가).
+- SOOP은 방송을 촬영·송출하는 휴머노이드 '수퍼스'를 공개했습니다(2026.12.26). 당분간 공식 방송과 행사에만 씁니다.
 
 ## 3. 현실적인 평가
 
@@ -65,6 +66,7 @@
 - AI Brief, 베이징 로봇산업협회, 휴머노이드 지형 이동 시험·로봇 배터리 단체표준 22건 작성 시작 (2026.12.23): https://dailyaibrief.com/news/beijing-robotics-22-standards-humanoid-terrain-batteries-YyoAFMNX
 - QbitAI, 유비테크 Thinker-RSI (2026.12.20): https://www.qbitai.com/2026/12/518015.html
 - RobotToday 주간 정리, LightManip-0 (2026.12.24): https://robottoday.com/article/robottoday-weekly-december-21-25-2026
+- 바이라인네트워크, SOOP, 방송을 찍고 후원에 춤으로 답하는 휴머노이드 '수퍼스' 공개 (2026.12.26): https://byline.network/2026/12/26-671/
 
 ## 업데이트 기록
 
@@ -73,4 +75,4 @@
 - 2026-12-24: 슈퍼 휴머노이드 시제품, Humanoid 작업 기록 추가
 - 2026-12-25: 레인보우로보틱스 미국 심사 통과, X-Humanoid 톈이 3.0 추가
 - 2026-12-26: Unitree G1-D 공장 시험, 베이징 로봇 단체표준 추가
-- 2026-12-27: 유비테크 Thinker-RSI, LightManip-0 추가
+- 2026-12-27: 유비테크 Thinker-RSI, LightManip-0 추가 / 오후: SOOP 수퍼스 추가
