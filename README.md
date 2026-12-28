@@ -3,23 +3,23 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-28
+- **마지막 갱신**: 2026-12-29
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-28** [로봇] [두산로보틱스, 작업 조건을 스스로 정하는 연마 로봇 '에이전틱 샌딩' CES 2027에서 공개 예정](https://www.ddaily.co.kr/page/view/2026122808582428807)
+- **2026-12-28** [로봇] [나우로보틱스, 국산 AI 반도체로 움직이는 산업용 휴머노이드 성과 발표 — 2027년 상용화 목표](https://view.asiae.co.kr/article/2026122809222510843)
+- **2026-12-28** [로봇] [캐나다 액시보, 같은 기반을 쓰는 휴머노이드 5종 시제품 공개 — 첫 제품은 2027년 1월 판매](https://www.irobotnews.com/news/articleView.html?idxno=50285)
+- **2026-12-27** [모델] [Google, Gemini Neon·Carbon에 암호 해독 악용을 막는 안전장치 추가](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/)
 - **2026-12-27** [로봇] [삼성·LG·현대차, CES 2027에서 휴머노이드 공개 예정](https://www.koreaherald.com/article/10980937)
 - **2026-12-27** [로봇] [[전망] 중국 휴머노이드 생산, 2026년 10만 대 넘을 것 — 중국 CCID 추산](https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html)
 - **2026-12-26** [로봇] [SOOP, 방송을 찍고 후원에 춤으로 답하는 휴머노이드 '수퍼스' 공개](https://byline.network/2026/12/26-671/)
-- **2026-12-25** [로봇] [Unitree, 휴머노이드 G1-D를 중국 자동차 시트 부품 생산라인에서 시험](https://dailyaibrief.com/news/unitree-g1-d-humanoids-car-parts-production-line-QXyjGK20)
 - **2026-12-25** [오픈모델] [앤트그룹, 5,600억 매개변수 공개 모델 Ling-3.3-flash 공개 — 이미지·영상 입력, MIT 라이선스](https://techdailytimes.com/ling-3-3-flash-goes-open-weight-ants-560b-mit-model-25b-active-1m-context/)
 - **2026-12-25** [오픈모델] [베이징 BAAI, 뇌 신호를 토큰으로 바꾸는 공개 모델 BrainToken 공개](https://ai.info/news/baai-open-sources-braintoken-neural-recordings)
-- **2026-12-24** [모델] ['모두의 AI' 3사, 국산 언어 모델만으로 서비스 구성](https://www.inews24.com/view/9991871)
-- **2026-12-24** [오픈모델] [텐센트, 컴퓨터 사용을 강화한 공개 가중치 모델 Hy4.1 flash 공개](https://huggingface.co/tencent/Hy4.1-flash)
-- **2026-12-24** [로봇] [레인보우로보틱스 'RB-Y1', 미국 안보 심사 조건부 통과](https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears)
-- **2026-12-24** [로봇] [중국 X-Humanoid, 바퀴형 휴머노이드 '톈이 3.0' 공개 — 생태계에 5년간 30억 위안 투자 계획](https://finance.yahoo.com/technology/ai/articles/2026-x-humanoid-global-ecosystem-081200517.html)
+- **2026-12-25** [로봇] [Unitree, 휴머노이드 G1-D를 중국 자동차 시트 부품 생산라인에서 시험](https://dailyaibrief.com/news/unitree-g1-d-humanoids-car-parts-production-line-QXyjGK20)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

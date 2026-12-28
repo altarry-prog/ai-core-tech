@@ -62,6 +62,7 @@
 
 - Neon 발표 시점 Artificial Analysis 지능 지수: Claude Fable 5.2(65) > GPT-6.2 Astra(62) > Gemini 4 Neon(61)
 - Gemini 앱 모델 선택: 자동 / 일상(Hydrogen) / 심층 분석(Neon) / 코드·복잡한 일(Carbon)
+- 암호 해독 안전장치(2026.12.27): Google이 Neon·Carbon에 널리 쓰이는 암호를 깨거나 약하게 만드는 요청을 막는 장치를 넣기 시작했습니다. 양자내성암호 전환·방어 작업·교육은 허용합니다.
 
 ## 흐름 읽기
 
@@ -94,6 +95,7 @@
 - ThreatAft, Gemini Helium (2026.12.19): https://threataft.com/articles/threataft-ai-week-in-review-december-14-19-2026
 - OfficeChai, Claude 헌법 2판 (2026.12.21): https://officechai.com/ai/anthropics-new-claude-constitution-bans-unauthorized-whistleblowing-tells-claude-to-go-passive-if-its-weights-are-stolen-drops-reward-hacking-clause/
 - AI타임스, OpenAI 미공개 모델 7종 성능 (2026.12.23): https://www.aitimes.com/news/articleView.html?idxno=218861
+- 9to5Google, Gemini 암호 해독 안전장치 (2026.12.27): https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/
 
 ## 업데이트 기록
 
@@ -101,3 +103,4 @@
 - 2026-12-22: Claude Opus 5.6·Sonnet 5.6, GPT-6.2 Cyber, GPT-Ada, Gemini Helium 추가
 - 2026-12-24: Claude 헌법 2판 추가
 - 2026-12-26: OpenAI 미공개 내부 모델 7종 성능 추가
+- 2026-12-29: Gemini Neon·Carbon 암호 해독 안전장치 추가
