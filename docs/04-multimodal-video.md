@@ -12,6 +12,7 @@
 - **Zyphra ZONOS3-Small (2026.12.22)**: 음성 합성·받아쓰기·소리 이해를 한 모델로 묶은 공개 가중치 모델입니다(Apache 2.0). 서버용 크기입니다.
 - **ChatGPT·Codex 소리 생성 (2026.12.23)**: 글 설명으로 효과음, 배경음, 연주곡, 말소리를 스테레오로 만듭니다. 유료 요금제에 차례로 적용되며 API는 아직 없습니다.
 - **LLaVA-OneVision-2.5 (2026.12.23)**: 녹화 영상과 실시간 영상(초당 30장면까지)을 함께 이해하는 40억·90억 매개변수 공개 모델입니다. 저자 발표 기준으로 90억 모델이 영상 시험 23개 중 22개에서 Qwen3.5-9B를 앞섰습니다(동료 심사 전).
+- **MiniCPM-o 5.5 (2026.12.29)**: 말하면서 영상·소리를 받아들이고 도구도 부르는 실시간 양방향 공개 모델입니다(전체 약 350억·활성 약 30억 매개변수, Apache 2.0). M4 아이패드에서 실시간으로 돌아간다고 합니다(회사 발표).
 
 ## 2. 영상 생성 모델 지형 (2026)
 
@@ -58,6 +59,7 @@
 - HOL, Zyphra, 음성 합성·받아쓰기·소리 이해를 합친 공개 모델 ZONOS3-Small 공개 (2026.12.22): https://hol.org/blog/zyphra-zonos3-small
 - Releasebot, OpenAI 릴리스 노트 모음 (2026.12.23): https://releasebot.io/updates/openai
 - arXiv, LLaVA-OneVision-2.5 (2026.12.23): https://arxiv.org/html/2612.38897
+- MLQ.ai, MiniCPM-o 5.5 (2026.12.29): https://mlq.ai/news/openbmb-open-sources-minicpm-o-55-a-full-duplex-model-that-runs-on-ipad/
 
 ## 업데이트 기록
 
@@ -66,3 +68,4 @@
 - 2026-12-25: Mistral Voxtral 3.1 추가 / 오후: Zyphra ZONOS3-Small 추가
 - 2026-12-26: ChatGPT 소리 생성 추가
 - 2026-12-29: LLaVA-OneVision-2.5 추가
+- 2026-12-30: MiniCPM-o 5.5 추가

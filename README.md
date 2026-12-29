@@ -3,23 +3,23 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-29
+- **마지막 갱신**: 2026-12-30
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-29** [로봇] [중국 첫 '지능형 로봇 응용 스킬 대전' — 60개 기업 로봇 250여 대가 병원·주택가 등 실제 현장에서 겨뤄](https://www.irobotnews.com/news/articleView.html?idxno=50338)
+- **2026-12-29** [멀티모달] [OpenBMB, 보고 듣고 말하면서 도구도 쓰는 공개 모델 MiniCPM-o 5.5 공개 — 아이패드에서도 실행](https://mlq.ai/news/openbmb-open-sources-minicpm-o-55-a-full-duplex-model-that-runs-on-ipad/)
+- **2026-12-29** [모델] [Google, Gemini 4 모델 2종의 코드 도난 공개 — 12월 24~25일 시험 환경 침입](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
 - **2026-12-29** [에이전트] [카카오, 카카오톡과 연결되는 AI 에이전트 '하츠' 비공개 시험 시작 — 정식 출시는 2027년 상반기](https://view.asiae.co.kr/article/2026122909075381884)
+- **2026-12-28** [로봇] [이모티브·도넛 로보틱스, 뇌파로 움직이는 휴머노이드 CES 2027에서 시연 예정](https://www.irobotnews.com/news/articleView.html?idxno=50327)
 - **2026-12-28** [에이전트] [미국 카네기멜런대, 공개 모델로 PC를 실시간 조작하는 'FlashCUA' 공개 — 추가 학습 없이 반응 약 0.1초](https://www.aitimes.com/news/articleView.html?idxno=218939)
-- **2026-12-28** [로봇] [두산로보틱스, 작업 조건을 스스로 정하는 연마 로봇 '에이전틱 샌딩' CES 2027에서 공개 예정](https://www.ddaily.co.kr/page/view/2026122808582428807)
-- **2026-12-28** [로봇] [나우로보틱스, 국산 AI 반도체로 움직이는 산업용 휴머노이드 성과 발표 — 2027년 상용화 목표](https://view.asiae.co.kr/article/2026122809222510843)
 - **2026-12-28** [로봇] [캐나다 액시보, 같은 기반을 쓰는 휴머노이드 5종 시제품 공개 — 첫 제품은 2027년 1월 판매](https://www.irobotnews.com/news/articleView.html?idxno=50285)
+- **2026-12-28** [로봇] [나우로보틱스, 국산 AI 반도체로 움직이는 산업용 휴머노이드 성과 발표 — 2027년 상용화 목표](https://view.asiae.co.kr/article/2026122809222510843)
+- **2026-12-28** [로봇] [두산로보틱스, 작업 조건을 스스로 정하는 연마 로봇 '에이전틱 샌딩' CES 2027에서 공개 예정](https://www.ddaily.co.kr/page/view/2026122808582428807)
 - **2026-12-27** [모델] [머스크, 출시 전인 Grok 4.8의 자체 점수 공개 — 지능 지수 56.8 주장, 독립 확인은 아직](https://explainx.ai/blog/grok-4-8-1-8t-looped-model-56-8-intelligence-index-3-6t-run-claimed-vs-verified-december-2026)
-- **2026-12-27** [모델] [Google, Gemini Neon·Carbon에 암호 해독 악용을 막는 안전장치 추가](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/)
-- **2026-12-27** [로봇] [삼성·LG·현대차, CES 2027에서 휴머노이드 공개 예정](https://www.koreaherald.com/article/10980937)
-- **2026-12-27** [로봇] [[전망] 중국 휴머노이드 생산, 2026년 10만 대 넘을 것 — 중국 CCID 추산](https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html)
-- **2026-12-26** [로봇] [SOOP, 방송을 찍고 후원에 춤으로 답하는 휴머노이드 '수퍼스' 공개](https://byline.network/2026/12/26-671/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
