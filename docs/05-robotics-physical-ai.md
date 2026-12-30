@@ -46,6 +46,8 @@
 - 액시보(2026.12.28 보도): 같은 기반을 쓰는 휴머노이드 5종 시제품을 공개했고, 연구용 '주니어'를 2027년 1월부터 팔 계획입니다.
 - 중국 청두에서 60개 기업의 로봇 250여 대가 병원·주택가·공장 등 실제 현장에서 겨루는 첫 '지능형 로봇 응용 스킬 대전'이 열렸습니다(2026.12.29, 점수와 실패율은 미공개).
 - 이모티브와 도넛 로보틱스는 뇌파로 움직이는 휴머노이드 '시나몬2'를 CES 2027에서 시연할 예정입니다(2026.12.28 발표).
+- Dexmal DM1-Flash(2026.12.29 보도): 50억 매개변수 공개 로봇 모델(Apache 2.0). 추가 학습 없는 실제 로봇 시험 성공률은 62.92%, RoboChallenge Zero에서는 35.00%입니다(회사 발표).
+- AGIBOT은 공연·매장용 휴머노이드 'NORA' 콘셉트를 공개했습니다(2026.12.29). 상용판은 2027년에 나올 것으로 예상합니다.
 
 ## 3. 현실적인 평가
 
@@ -85,6 +87,8 @@
 - 로봇신문, 액시보 휴머노이드 5종 (2026.12.28): https://www.irobotnews.com/news/articleView.html?idxno=50285
 - 로봇신문, 중국 로봇 스킬 대전 (2026.12.29): https://www.irobotnews.com/news/articleView.html?idxno=50338
 - 로봇신문, 뇌파 조종 휴머노이드 (2026.12.28): https://www.irobotnews.com/news/articleView.html?idxno=50327
+- MLQ.ai, DM1-Flash (2026.12.29): https://mlq.ai/news/dexmal-open-sources-5b-robot-model-dm1-flash-under-apache-20-license/
+- Ubergizmo, AGIBOT NORA (2026.12.29): https://www.ubergizmo.com/2026/12/agibot-nora/
 
 ## 업데이트 기록
 
@@ -96,4 +100,4 @@
 - 2026-12-27: 유비테크 Thinker-RSI, LightManip-0 추가 / 오후: SOOP 수퍼스 추가
 - 2026-12-28: 폭스콘·가와사키 합작사, CES 2027 예고, 중국 휴머노이드 생산 추산 추가
 - 2026-12-29: NVIDIA 슈퍼소닉, 나우로보틱스, 두산로보틱스, 액시보 추가
-- 2026-12-30: 중국 로봇 스킬 대전, 뇌파 조종 휴머노이드 시연 예고 추가
+- 2026-12-30: 중국 로봇 스킬 대전, 뇌파 조종 휴머노이드 시연 예고 추가 / 오후: DM1-Flash, AGIBOT NORA 추가
