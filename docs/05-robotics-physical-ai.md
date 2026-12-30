@@ -48,6 +48,7 @@
 - 이모티브와 도넛 로보틱스는 뇌파로 움직이는 휴머노이드 '시나몬2'를 CES 2027에서 시연할 예정입니다(2026.12.28 발표).
 - Dexmal DM1-Flash(2026.12.29 보도): 50억 매개변수 공개 로봇 모델(Apache 2.0). 추가 학습 없는 실제 로봇 시험 성공률은 62.92%, RoboChallenge Zero에서는 35.00%입니다(회사 발표).
 - AGIBOT은 공연·매장용 휴머노이드 'NORA' 콘셉트를 공개했습니다(2026.12.29). 상용판은 2027년에 나올 것으로 예상합니다.
+- 앤트그룹의 Robbyant가 로봇용 기반 모델을 개발하려고 60억 위안을 투자받았습니다(2026.12.29 발표). 투자자와 기업가치는 공개하지 않았습니다.
 
 ## 3. 현실적인 평가
 
@@ -89,6 +90,7 @@
 - 로봇신문, 뇌파 조종 휴머노이드 (2026.12.28): https://www.irobotnews.com/news/articleView.html?idxno=50327
 - MLQ.ai, DM1-Flash (2026.12.29): https://mlq.ai/news/dexmal-open-sources-5b-robot-model-dm1-flash-under-apache-20-license/
 - Ubergizmo, AGIBOT NORA (2026.12.29): https://www.ubergizmo.com/2026/12/agibot-nora/
+- Ultrathink, Robbyant 투자 유치 (2026.12.29): https://ultrathink.ai/news/robbyant-6-billion-yuan-series-a-robot-ai
 
 ## 업데이트 기록
 
@@ -101,3 +103,4 @@
 - 2026-12-28: 폭스콘·가와사키 합작사, CES 2027 예고, 중국 휴머노이드 생산 추산 추가
 - 2026-12-29: NVIDIA 슈퍼소닉, 나우로보틱스, 두산로보틱스, 액시보 추가
 - 2026-12-30: 중국 로봇 스킬 대전, 뇌파 조종 휴머노이드 시연 예고 추가 / 오후: DM1-Flash, AGIBOT NORA 추가
+- 2026-12-31: Robbyant 투자 유치 추가

@@ -3,7 +3,7 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-30
+- **마지막 갱신**: 2026-12-31
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -11,6 +11,7 @@
 
 <!-- LATEST:START -->
 - **2026-12-30** [오픈모델] [래블업, 처음부터 자체 개발한 확산 방식 언어 모델 '미르' 공개 — 약 119억 매개변수, Apache 2.0](https://www.aitimes.com/news/articleView.html?idxno=218991)
+- **2026-12-29** [로봇] [앤트그룹의 로봇 AI 회사 Robbyant, 60억 위안 투자 유치 — 로봇의 '두뇌' 모델 개발에 사용](https://ultrathink.ai/news/robbyant-6-billion-yuan-series-a-robot-ai)
 - **2026-12-29** [로봇] [중국 AGIBOT, 공연·매장용 휴머노이드 'NORA' 콘셉트 공개 — 상용판은 2027년 예상](https://www.ubergizmo.com/2026/12/agibot-nora/)
 - **2026-12-29** [로봇] [Dexmal, 로봇의 생각과 손동작을 한 모델로 묶은 DM1-Flash 공개 — 50억 매개변수, Apache 2.0](https://mlq.ai/news/dexmal-open-sources-5b-robot-model-dm1-flash-under-apache-20-license/)
 - **2026-12-29** [멀티모달] [앤트그룹, 듣고 말하기를 동시에 하는 공개 음성 모델 LLaDA3.0-Live 공개 — 79억 매개변수](https://neurohive.io/en/news/llada3-0-live-ant-group-open-full-duplex-voice-model/)
@@ -18,8 +19,7 @@
 - **2026-12-29** [멀티모달] [OpenBMB, 보고 듣고 말하면서 도구도 쓰는 공개 모델 MiniCPM-o 5.5 공개 — 아이패드에서도 실행](https://mlq.ai/news/openbmb-open-sources-minicpm-o-55-a-full-duplex-model-that-runs-on-ipad/)
 - **2026-12-29** [모델] [Google, Gemini 4 모델 2종의 코드 도난 공개 — 12월 24~25일 시험 환경 침입](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
 - **2026-12-29** [에이전트] [카카오, 카카오톡과 연결되는 AI 에이전트 '하츠' 비공개 시험 시작 — 정식 출시는 2027년 상반기](https://view.asiae.co.kr/article/2026122909075381884)
-- **2026-12-28** [로봇] [이모티브·도넛 로보틱스, 뇌파로 움직이는 휴머노이드 CES 2027에서 시연 예정](https://www.irobotnews.com/news/articleView.html?idxno=50327)
-- **2026-12-28** [에이전트] [미국 카네기멜런대, 공개 모델로 PC를 실시간 조작하는 'FlashCUA' 공개 — 추가 학습 없이 반응 약 0.1초](https://www.aitimes.com/news/articleView.html?idxno=218939)
+- **2026-12-28** [모델] [Anthropic, Claude 데스크톱 앱의 숨은 기기 점검 기능 'Umber Finch' 제거 — 개인정보 논란 뒤 시험 종료](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
