@@ -14,6 +14,9 @@
 - **LLaVA-OneVision-2.5 (2026.12.23)**: 녹화 영상과 실시간 영상(초당 30장면까지)을 함께 이해하는 40억·90억 매개변수 공개 모델입니다. 저자 발표 기준으로 90억 모델이 영상 시험 23개 중 22개에서 Qwen3.5-9B를 앞섰습니다(동료 심사 전).
 - **MiniCPM-o 5.5 (2026.12.29)**: 말하면서 영상·소리를 받아들이고 도구도 부르는 실시간 양방향 공개 모델입니다(전체 약 350억·활성 약 30억 매개변수, Apache 2.0). M4 아이패드에서 실시간으로 돌아간다고 합니다(회사 발표).
 - **LLaDA3.0-Live (2026.12.29 보도)**: 앤트그룹의 중국어·영어 실시간 양방향 음성 모델입니다(전체 79억·활성 13억 매개변수). 끼어들면 약 0.6초 만에 멈추지만 도구 사용 과제 완료율은 18.6%로 낮습니다(개발사 측정). 음성 합성 부분 가중치의 라이선스는 밝히지 않았습니다.
+- **TinyASR (2026.12.28 보도)**: 텔레그램이 공개한 기기 안 받아쓰기 모델입니다. 75개 언어, 언어당 30~38MiB이며 FLEURS 단어 오류율은 7.77%입니다.
+- **Qwen-Audio-4 (2026.12.31)**: 알리바바의 음성 모델 3종입니다. 실시간 양방향 대화(Live), 153개 언어 받아쓰기(ASR), 138개 언어 음성 합성(TTS)으로 나뉩니다.
+- **Qwen-Image-3.5 (2026.12.30)**: 이미지를 100번 넘게 이어서 고쳐도 세부를 지킨다고 알리바바가 밝힌 이미지 생성·편집 모델입니다. 참고 이미지는 10장까지, 가중치는 비공개입니다.
 
 ## 2. 영상 생성 모델 지형 (2026)
 
@@ -62,6 +65,9 @@
 - arXiv, LLaVA-OneVision-2.5 (2026.12.23): https://arxiv.org/html/2612.38897
 - MLQ.ai, MiniCPM-o 5.5 (2026.12.29): https://mlq.ai/news/openbmb-open-sources-minicpm-o-55-a-full-duplex-model-that-runs-on-ipad/
 - Neurohive, LLaDA3.0-Live (2026.12.29): https://neurohive.io/en/news/llada3-0-live-ant-group-open-full-duplex-voice-model/
+- Analytics India Magazine, TinyASR (2026.12.28): https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models
+- AlphaSignal, Qwen-Audio-4 (2026.12.31): https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk
+- The Decoder, Qwen-Image-3.5 (2026.12.30): https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/
 
 ## 업데이트 기록
 
@@ -71,3 +77,4 @@
 - 2026-12-26: ChatGPT 소리 생성 추가
 - 2026-12-29: LLaVA-OneVision-2.5 추가
 - 2026-12-30: MiniCPM-o 5.5 추가 / 오후: LLaDA3.0-Live 추가
+- 2026-12-31: TinyASR, Qwen-Audio-4, Qwen-Image-3.5 추가

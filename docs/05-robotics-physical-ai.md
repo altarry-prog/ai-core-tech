@@ -49,6 +49,8 @@
 - Dexmal DM1-Flash(2026.12.29 보도): 50억 매개변수 공개 로봇 모델(Apache 2.0). 추가 학습 없는 실제 로봇 시험 성공률은 62.92%, RoboChallenge Zero에서는 35.00%입니다(회사 발표).
 - AGIBOT은 공연·매장용 휴머노이드 'NORA' 콘셉트를 공개했습니다(2026.12.29). 상용판은 2027년에 나올 것으로 예상합니다.
 - 앤트그룹의 Robbyant가 로봇용 기반 모델을 개발하려고 60억 위안을 투자받았습니다(2026.12.29 발표). 투자자와 기업가치는 공개하지 않았습니다.
+- 샤오미 Xiaomi-Robotics-2(2026.12.30): 공장에서 로봇 2대가 20시간 연속 상자 3,294개를 접었습니다. 형식을 정하지 않은 과제 48개의 평균 성공률은 54.2%입니다(회사 발표, 가중치 미공개).
+- 로보티즈(2026.12.31): 휴머노이드 'AI 사피엔스'의 뒤공중돌기 영상을 공개했고, 연구용 'AIS-K1'을 2027년 2월부터 팔 계획입니다.
 
 ## 3. 현실적인 평가
 
@@ -91,6 +93,8 @@
 - MLQ.ai, DM1-Flash (2026.12.29): https://mlq.ai/news/dexmal-open-sources-5b-robot-model-dm1-flash-under-apache-20-license/
 - Ubergizmo, AGIBOT NORA (2026.12.29): https://www.ubergizmo.com/2026/12/agibot-nora/
 - Ultrathink, Robbyant 투자 유치 (2026.12.29): https://ultrathink.ai/news/robbyant-6-billion-yuan-series-a-robot-ai
+- Pandaily, Xiaomi-Robotics-2 (2026.12.30): https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run
+- 뉴스핌, 로보티즈 AI 사피엔스 (2026.12.31): https://www.newspim.com/news/view/20261231000096
 
 ## 업데이트 기록
 
@@ -103,4 +107,4 @@
 - 2026-12-28: 폭스콘·가와사키 합작사, CES 2027 예고, 중국 휴머노이드 생산 추산 추가
 - 2026-12-29: NVIDIA 슈퍼소닉, 나우로보틱스, 두산로보틱스, 액시보 추가
 - 2026-12-30: 중국 로봇 스킬 대전, 뇌파 조종 휴머노이드 시연 예고 추가 / 오후: DM1-Flash, AGIBOT NORA 추가
-- 2026-12-31: Robbyant 투자 유치 추가
+- 2026-12-31: Robbyant 투자 유치 추가 / 오후: Xiaomi-Robotics-2, 로보티즈 AI 사피엔스 추가
