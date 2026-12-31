@@ -3,23 +3,23 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2026-12-31
+- **마지막 갱신**: 2027-01-01
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-31** [에이전트] [네이버, AI 비서 '버드'에 매장 관리 기능 연결 — 대화로 쿠폰 발급·리뷰 답글·매출 확인](https://www.aitimes.com/news/articleView.html?idxno=219046)
 - **2026-12-31** [로봇] [로보티즈, 두 발 휴머노이드 'AI 사피엔스'의 뒤공중돌기 영상 공개 — 연구용 'AIS-K1'은 2027년 2월 판매](https://www.newspim.com/news/view/20261231000096)
 - **2026-12-31** [멀티모달] [알리바바, 음성 모델 3종 Qwen-Audio-4 공개 — 실시간 대화·받아쓰기·음성 합성](https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk)
+- **2026-12-30** [오픈모델] [차이나텔레콤, 화웨이 칩으로 학습한 2,850억 매개변수 공개 모델 Xing4.1-Flash 공개 — Apache 2.0](https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release)
 - **2026-12-30** [모델] [SpaceX, Anthropic 모델의 답변으로 Grok을 학습시켰다는 보도 — 코딩 예시 10만 건 모은 뒤 중단](https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/)
 - **2026-12-30** [멀티모달] [알리바바, 100번 넘게 고쳐도 세부를 지킨다는 이미지 모델 Qwen-Image-3.5 공개 — 가중치는 비공개](https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/)
 - **2026-12-30** [로봇] [샤오미, 로봇 모델 Xiaomi-Robotics-2 공개 — 공장에서 20시간 연속 상자 3,294개 접어](https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run)
 - **2026-12-30** [오픈모델] [래블업, 처음부터 자체 개발한 확산 방식 언어 모델 '미르' 공개 — 약 119억 매개변수, Apache 2.0](https://www.aitimes.com/news/articleView.html?idxno=218991)
+- **2026-12-29** [로봇] [뉴로메카, 두 팔 산업용 휴머노이드 '에이르' CES 2027에서 공개 예정](https://zdnet.co.kr/view/?no=20261229151640)
 - **2026-12-29** [로봇] [앤트그룹의 로봇 AI 회사 Robbyant, 60억 위안 투자 유치 — 로봇의 '두뇌' 모델 개발에 사용](https://ultrathink.ai/news/robbyant-6-billion-yuan-series-a-robot-ai)
-- **2026-12-29** [로봇] [중국 AGIBOT, 공연·매장용 휴머노이드 'NORA' 콘셉트 공개 — 상용판은 2027년 예상](https://www.ubergizmo.com/2026/12/agibot-nora/)
-- **2026-12-29** [로봇] [Dexmal, 로봇의 생각과 손동작을 한 모델로 묶은 DM1-Flash 공개 — 50억 매개변수, Apache 2.0](https://mlq.ai/news/dexmal-open-sources-5b-robot-model-dm1-flash-under-apache-20-license/)
-- **2026-12-29** [멀티모달] [앤트그룹, 듣고 말하기를 동시에 하는 공개 음성 모델 LLaDA3.0-Live 공개 — 79억 매개변수](https://neurohive.io/en/news/llada3-0-live-ant-group-open-full-duplex-voice-model/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

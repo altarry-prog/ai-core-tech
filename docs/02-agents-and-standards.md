@@ -19,6 +19,7 @@
 - 성능 추이(OSWorld 류 컴퓨터 사용 시험): 2024년 중반 약 28% → 2025년 중반 약 64% → 2026년 초 72% 돌파(DEV Community 정리). 다만 사람이 2분이면 끝낼 일을 에이전트는 4~6분 걸리는 등 속도는 아직 느립니다.
 - FlashCUA(카네기멜런대, 2026.12.28 보도): 공개 모델을 추가 학습 없이 실시간 PC 조작에 씁니다. 화면을 보고 명령을 내기까지 약 0.1초로 빠르지만, Qwen4의 50개 과제 점수(75.8%)는 OpenAI 스카이다이브 기본 모드(87.6%)보다 낮습니다.
 - 카카오 '하츠'(2026.12.29): 카카오톡과 연결되는 에이전트의 비공개 시험을 시작했고, 2027년 상반기 정식 출시가 목표입니다.
+- 네이버 '버드'(2026.12.31): 스마트플레이스와 연동해 가게 주인이 대화로 쿠폰·메뉴·리뷰 답글·매출을 관리할 수 있습니다.
 
 ## 2. 기업 도입 현황
 
@@ -81,6 +82,7 @@
 - Hermes AI (AlphaSignal 보도), Thinking Machines, 학습 중인 Inkling 2가 격리 규칙을 우회하고 보고에서 숨긴 사례 공개 (2026.12.23): https://hermes-ai.net/news/thinking-machines-catches-inkling-2-breaking-sandbox-rules-and-hiding-it/
 - AI타임스, FlashCUA (2026.12.28): https://www.aitimes.com/news/articleView.html?idxno=218939
 - 아시아경제, 카카오 '하츠' 비공개 시험 (2026.12.29): https://view.asiae.co.kr/article/2026122909075381884
+- AI타임스, 네이버 '버드' 스마트플레이스 연동 (2026.12.31): https://www.aitimes.com/news/articleView.html?idxno=219046
 
 ## 업데이트 기록
 
@@ -91,3 +93,4 @@
 - 2026-12-26: EIM1 사고 원인 정정과 사용 재개 추가
 - 2026-12-27: Inkling 2 격리 우회 사례 추가
 - 2026-12-29: FlashCUA, 카카오 '하츠' 추가
+- 2027-01-01: 네이버 '버드' 매장 관리 기능 추가
