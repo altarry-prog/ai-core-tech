@@ -10,6 +10,7 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [모델] [Apodex, 과학 연구용 모델 'Apodex Flash 1.0' 출시 — 2,000억 매개변수, 100만 토큰당 입력 0.15달러](https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html)
 - **2027-01-01** [로봇] [중국 갤봇, 로봇 에이전트 'Galbot-RUA'가 RoboDojo 평가 1위라고 발표 — 성공률 95.65%](https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate)
 - **2026-12-31** [로봇] [테슬라, 휴머노이드 '옵티머스 3세대' 영상 공개 — 원격조종 없이 축구·소파 운반 주장, 가격·판매일은 미정](https://teslant.com/en/news/tesla-optimus-gen-3-unveiled-video-football-sofa-autonomous-no-price-no-sale-date-2026-12)
 - **2026-12-31** [에이전트] [카카오, AI 에이전트 안전 기준 강화 — 결제·계약·데이터 삭제는 사람이 먼저 승인](https://www.digitaltoday.co.kr/news/articleView.html?idxno=726738)
@@ -19,7 +20,6 @@
 - **2026-12-31** [로봇] [로보티즈, 두 발 휴머노이드 'AI 사피엔스'의 뒤공중돌기 영상 공개 — 연구용 'AIS-K1'은 2027년 2월 판매](https://www.newspim.com/news/view/20261231000096)
 - **2026-12-31** [멀티모달] [알리바바, 음성 모델 3종 Qwen-Audio-4 공개 — 실시간 대화·받아쓰기·음성 합성](https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk)
 - **2026-12-30** [오픈모델] [차이나텔레콤, 화웨이 칩으로 학습한 2,850억 매개변수 공개 모델 Xing4.1-Flash 공개 — Apache 2.0](https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release)
-- **2026-12-30** [모델] [SpaceX, Anthropic 모델의 답변으로 Grok을 학습시켰다는 보도 — 코딩 예시 10만 건 모은 뒤 중단](https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
