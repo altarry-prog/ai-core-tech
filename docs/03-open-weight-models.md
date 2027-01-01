@@ -24,6 +24,7 @@
 | Ling-3.3-flash | 앤트그룹(inclusionAI) | 2026.12.25 | 5,600억 매개변수(활성 약 250억), 100만 토큰, 이미지·영상 입력. MIT 라이선스 |
 | 미르(mir) | 래블업(한국) | 2026.12.30 보도 | 약 119억 매개변수, 확산 방식 언어 모델(기존 방식도 지원). 연구용 공개판 2종, Apache 2.0 |
 | Xing4.1-Flash | 차이나텔레콤 | 2026.12.30 | 2,850억 매개변수(활성 170억), 100만 토큰, Apache 2.0. 화웨이 어센드 910C 8,192개로 학습 |
+| River-1-Base | River AI | 2026.12.31 | 2조 6,615억 매개변수(활성 528억), 100만 토큰. 대화용으로 다듬지 않은 기본 모델. 자체 라이선스(상업 이용 가능, 파생 모델 이름에 'River' 표기 의무) |
 
 - 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
 - 스위스는 유럽 저작권법을 지키도록 설계한 국가 공개 모델 **Apertus**를 운영합니다(1.5판 2026.7). 'AI 주권' 사례로 자주 언급됩니다.
@@ -66,6 +67,7 @@
 - AI.info (Quesma 글 정리), Quesma, 공개 가중치 모델에 하루 만에 뒷문을 심는 실험 공개 (2026.12.23): https://ai.info/news/quesma-open-weight-model-backdoor-one-day
 - AI타임스, 래블업 미르 (2026.12.30): https://www.aitimes.com/news/articleView.html?idxno=218991
 - Pandaily, Xing4.1-Flash (2026.12.30): https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release
+- River AI, River-1-Base (2026.12.31): https://river.ai/river-1-base
 
 ## 업데이트 기록
 
@@ -75,4 +77,4 @@
 - 2026-12-25: GLM-5.4, Hy4.1 flash 추가 / 오후: Cascade-3, Dory2.0 추가
 - 2026-12-27: Ling-3.3-flash 추가 / 오후: 공개 모델 뒷문 실험 추가
 - 2026-12-30: 래블업 미르 추가
-- 2027-01-01: Xing4.1-Flash 추가
+- 2027-01-01: Xing4.1-Flash 추가 / 오후: River-1-Base 추가

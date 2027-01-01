@@ -10,6 +10,9 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [로봇] [중국 갤봇, 로봇 에이전트 'Galbot-RUA'가 RoboDojo 평가 1위라고 발표 — 성공률 95.65%](https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate)
+- **2026-12-31** [에이전트] [카카오, AI 에이전트 안전 기준 강화 — 결제·계약·데이터 삭제는 사람이 먼저 승인](https://www.digitaltoday.co.kr/news/articleView.html?idxno=726738)
+- **2026-12-31** [오픈모델] [River AI, 2조 6,615억 매개변수 공개 모델 River-1-Base 공개 — 4명이 약 60일 만에 개발](https://river.ai/river-1-base)
 - **2026-12-31** [모델] [SpaceX(옛 xAI), Grok 5 비공개 베타 시작 — 지능 지수 60으로 최상위권 진입, 1위는 아님](https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta)
 - **2026-12-31** [에이전트] [네이버, AI 비서 '버드'에 매장 관리 기능 연결 — 대화로 쿠폰 발급·리뷰 답글·매출 확인](https://www.aitimes.com/news/articleView.html?idxno=219046)
 - **2026-12-31** [로봇] [로보티즈, 두 발 휴머노이드 'AI 사피엔스'의 뒤공중돌기 영상 공개 — 연구용 'AIS-K1'은 2027년 2월 판매](https://www.newspim.com/news/view/20261231000096)
@@ -17,9 +20,6 @@
 - **2026-12-30** [오픈모델] [차이나텔레콤, 화웨이 칩으로 학습한 2,850억 매개변수 공개 모델 Xing4.1-Flash 공개 — Apache 2.0](https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release)
 - **2026-12-30** [모델] [SpaceX, Anthropic 모델의 답변으로 Grok을 학습시켰다는 보도 — 코딩 예시 10만 건 모은 뒤 중단](https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/)
 - **2026-12-30** [멀티모달] [알리바바, 100번 넘게 고쳐도 세부를 지킨다는 이미지 모델 Qwen-Image-3.5 공개 — 가중치는 비공개](https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/)
-- **2026-12-30** [로봇] [샤오미, 로봇 모델 Xiaomi-Robotics-2 공개 — 공장에서 20시간 연속 상자 3,294개 접어](https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run)
-- **2026-12-30** [오픈모델] [래블업, 처음부터 자체 개발한 확산 방식 언어 모델 '미르' 공개 — 약 119억 매개변수, Apache 2.0](https://www.aitimes.com/news/articleView.html?idxno=218991)
-- **2026-12-29** [로봇] [뉴로메카, 두 팔 산업용 휴머노이드 '에이르' CES 2027에서 공개 예정](https://zdnet.co.kr/view/?no=20261229151640)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
