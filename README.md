@@ -10,6 +10,7 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-31** [모델] [SpaceX(옛 xAI), Grok 5 비공개 베타 시작 — 지능 지수 60으로 최상위권 진입, 1위는 아님](https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta)
 - **2026-12-31** [에이전트] [네이버, AI 비서 '버드'에 매장 관리 기능 연결 — 대화로 쿠폰 발급·리뷰 답글·매출 확인](https://www.aitimes.com/news/articleView.html?idxno=219046)
 - **2026-12-31** [로봇] [로보티즈, 두 발 휴머노이드 'AI 사피엔스'의 뒤공중돌기 영상 공개 — 연구용 'AIS-K1'은 2027년 2월 판매](https://www.newspim.com/news/view/20261231000096)
 - **2026-12-31** [멀티모달] [알리바바, 음성 모델 3종 Qwen-Audio-4 공개 — 실시간 대화·받아쓰기·음성 합성](https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk)
@@ -19,7 +20,6 @@
 - **2026-12-30** [로봇] [샤오미, 로봇 모델 Xiaomi-Robotics-2 공개 — 공장에서 20시간 연속 상자 3,294개 접어](https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run)
 - **2026-12-30** [오픈모델] [래블업, 처음부터 자체 개발한 확산 방식 언어 모델 '미르' 공개 — 약 119억 매개변수, Apache 2.0](https://www.aitimes.com/news/articleView.html?idxno=218991)
 - **2026-12-29** [로봇] [뉴로메카, 두 팔 산업용 휴머노이드 '에이르' CES 2027에서 공개 예정](https://zdnet.co.kr/view/?no=20261229151640)
-- **2026-12-29** [로봇] [앤트그룹의 로봇 AI 회사 Robbyant, 60억 위안 투자 유치 — 로봇의 '두뇌' 모델 개발에 사용](https://ultrathink.ai/news/robbyant-6-billion-yuan-series-a-robot-ai)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
