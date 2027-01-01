@@ -59,6 +59,7 @@
 
 - 시연은 화려하지만 가정에 들어오기에는 아직 멀었다는 평가가 많습니다(The Next Web).
 - 안전성과 실제 배치가 가장 큰 숙제입니다(AI Business).
+- Robometrics(2026.12.31, 동료 심사 전 논문): 모의 환경의 휴머노이드에게 50가지 능력을 150개 과제로 시험했더니 최상위 모델도 54.0%에 그쳤습니다.
 
 ## 4. 월드 모델과의 연결
 
@@ -101,6 +102,7 @@
 - 지디넷코리아, 뉴로메카 에이르 (2026.12.29): https://zdnet.co.kr/view/?no=20261229151640
 - Pandaily, Galbot-RUA (2027.1.1): https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate
 - TeslAnt, 테슬라 옵티머스 3세대 (2026.12.31): https://teslant.com/en/news/tesla-optimus-gen-3-unveiled-video-football-sofa-autonomous-no-price-no-sale-date-2026-12
+- arXiv, Robometrics (2026.12.31): https://arxiv.org/abs/2612.50307
 
 ## 업데이트 기록
 
@@ -115,3 +117,4 @@
 - 2026-12-30: 중국 로봇 스킬 대전, 뇌파 조종 휴머노이드 시연 예고 추가 / 오후: DM1-Flash, AGIBOT NORA 추가
 - 2026-12-31: Robbyant 투자 유치 추가 / 오후: Xiaomi-Robotics-2, 로보티즈 AI 사피엔스 추가
 - 2027-01-01: 뉴로메카 '에이르' 추가 / 오후: Galbot-RUA 추가 / 저녁: 테슬라 옵티머스 3세대 추가
+- 2027-01-02: Robometrics 추가

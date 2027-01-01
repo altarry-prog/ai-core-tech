@@ -3,7 +3,7 @@
 최신 AI 모델, 에이전트, 멀티모달·영상, 로봇, 작동 원리를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-core-tech/
-- **마지막 갱신**: 2027-01-01
+- **마지막 갱신**: 2027-01-02
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -12,14 +12,14 @@
 <!-- LATEST:START -->
 - **2027-01-01** [모델] [Apodex, 과학 연구용 모델 'Apodex Flash 1.0' 출시 — 2,000억 매개변수, 100만 토큰당 입력 0.15달러](https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html)
 - **2027-01-01** [로봇] [중국 갤봇, 로봇 에이전트 'Galbot-RUA'가 RoboDojo 평가 1위라고 발표 — 성공률 95.65%](https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate)
+- **2026-12-31** [모델] [Google, Gemini 3.8·3.6 Flash API 가격 2027년 1월 1일부터 두 배로 — 입력 1.50달러, 출력 7.50달러](https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027)
+- **2026-12-31** [지표] [휴머노이드의 '사람다운 능력'을 재는 시험 Robometrics 공개 — 최상위 모델도 54.0%](https://arxiv.org/abs/2612.50307)
+- **2026-12-31** [오픈모델] [퓨디파이, 개인 PC용 에이전트 모델 Ajax-9B 가중치 공개 — 약 94억 매개변수, Apache 2.0](https://hol.org/blog/ajax-9b-weights)
 - **2026-12-31** [로봇] [테슬라, 휴머노이드 '옵티머스 3세대' 영상 공개 — 원격조종 없이 축구·소파 운반 주장, 가격·판매일은 미정](https://teslant.com/en/news/tesla-optimus-gen-3-unveiled-video-football-sofa-autonomous-no-price-no-sale-date-2026-12)
 - **2026-12-31** [에이전트] [카카오, AI 에이전트 안전 기준 강화 — 결제·계약·데이터 삭제는 사람이 먼저 승인](https://www.digitaltoday.co.kr/news/articleView.html?idxno=726738)
 - **2026-12-31** [오픈모델] [River AI, 2조 6,615억 매개변수 공개 모델 River-1-Base 공개 — 4명이 약 60일 만에 개발](https://river.ai/river-1-base)
 - **2026-12-31** [모델] [SpaceX(옛 xAI), Grok 5 비공개 베타 시작 — 지능 지수 60으로 최상위권 진입, 1위는 아님](https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta)
 - **2026-12-31** [에이전트] [네이버, AI 비서 '버드'에 매장 관리 기능 연결 — 대화로 쿠폰 발급·리뷰 답글·매출 확인](https://www.aitimes.com/news/articleView.html?idxno=219046)
-- **2026-12-31** [로봇] [로보티즈, 두 발 휴머노이드 'AI 사피엔스'의 뒤공중돌기 영상 공개 — 연구용 'AIS-K1'은 2027년 2월 판매](https://www.newspim.com/news/view/20261231000096)
-- **2026-12-31** [멀티모달] [알리바바, 음성 모델 3종 Qwen-Audio-4 공개 — 실시간 대화·받아쓰기·음성 합성](https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk)
-- **2026-12-30** [오픈모델] [차이나텔레콤, 화웨이 칩으로 학습한 2,850억 매개변수 공개 모델 Xing4.1-Flash 공개 — Apache 2.0](https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

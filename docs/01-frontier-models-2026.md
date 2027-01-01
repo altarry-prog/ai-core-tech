@@ -64,6 +64,7 @@
 - Gemini 앱 모델 선택: 자동 / 일상(Hydrogen) / 심층 분석(Neon) / 코드·복잡한 일(Carbon)
 - 암호 해독 안전장치(2026.12.27): Google이 Neon·Carbon에 널리 쓰이는 암호를 깨거나 약하게 만드는 요청을 막는 장치를 넣기 시작했습니다. 양자내성암호 전환·방어 작업·교육은 허용합니다.
 - 코드 도난(2026.12.29 공개): 12월 24~25일 공격자가 시험 환경에 들어가 Hydrogen과 Carbon의 코드를 복사해 갔습니다. Google은 고객·이용자·학습 데이터 접근 흔적은 없다고 밝혔고, 조사는 진행 중입니다.
+- 가격 인상(2027.1.1): Gemini 3.8 Flash와 3.6 Flash의 API 가격이 두 배가 됩니다. 100만 토큰당 입력 0.75 → 1.50달러, 출력 3.75 → 7.50달러이며 Flash-Lite는 그대로입니다(AI Weekly 보도 기준).
 
 ## SpaceX (옛 xAI)
 
@@ -105,6 +106,7 @@
 - 9to5Google, Gemini 암호 해독 안전장치 (2026.12.27): https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/
 - The Hacker News, Gemini 4 코드 도난 (2026.12.29): https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
 - iClarified, Grok 5 비공개 베타 (2027.1.1): https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta
+- AI Weekly, Gemini Flash 가격 인상 (2026.12.31): https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027
 
 ## 업데이트 기록
 
@@ -115,3 +117,4 @@
 - 2026-12-29: Gemini Neon·Carbon 암호 해독 안전장치 추가
 - 2026-12-30: Gemini 4 Hydrogen·Carbon 코드 도난 추가
 - 2027-01-01: Grok 5 비공개 베타 추가
+- 2027-01-02: Gemini 3.8·3.6 Flash 가격 인상 추가

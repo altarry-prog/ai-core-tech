@@ -25,6 +25,8 @@
 | 미르(mir) | 래블업(한국) | 2026.12.30 보도 | 약 119억 매개변수, 확산 방식 언어 모델(기존 방식도 지원). 연구용 공개판 2종, Apache 2.0 |
 | Xing4.1-Flash | 차이나텔레콤 | 2026.12.30 | 2,850억 매개변수(활성 170억), 100만 토큰, Apache 2.0. 화웨이 어센드 910C 8,192개로 학습 |
 | River-1-Base | River AI | 2026.12.31 | 2조 6,615억 매개변수(활성 528억), 100만 토큰. 대화용으로 다듬지 않은 기본 모델. 자체 라이선스(상업 이용 가능, 파생 모델 이름에 'River' 표기 의무) |
+| sci-llm-jp-4-8b-thinking | 일본 국립정보학연구소 | 2026.12.28 | 학술 분야 특화, 일본어·영어 지원, 외부 도구 사용. 라이선스는 내려받기 전에 확인 필요 |
+| Ajax-9B | 퓨디파이(개인) | 2026.12.31 | 약 94억 매개변수, 약 26만 토큰, Apache 2.0. Qwen 3.5 9B를 에이전트용으로 추가 학습. 거절 기능을 없앴고 안전성 검증 없음 |
 
 - 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
 - 스위스는 유럽 저작권법을 지키도록 설계한 국가 공개 모델 **Apertus**를 운영합니다(1.5판 2026.7). 'AI 주권' 사례로 자주 언급됩니다.
@@ -68,6 +70,8 @@
 - AI타임스, 래블업 미르 (2026.12.30): https://www.aitimes.com/news/articleView.html?idxno=218991
 - Pandaily, Xing4.1-Flash (2026.12.30): https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release
 - River AI, River-1-Base (2026.12.31): https://river.ai/river-1-base
+- NII LLMC, sci-llm-jp-4-8b-thinking (2026.12.28): https://llmc.nii.ac.jp/topics/20261228/
+- HOL, Ajax-9B (2027.1.1): https://hol.org/blog/ajax-9b-weights
 
 ## 업데이트 기록
 
@@ -78,3 +82,4 @@
 - 2026-12-27: Ling-3.3-flash 추가 / 오후: 공개 모델 뒷문 실험 추가
 - 2026-12-30: 래블업 미르 추가
 - 2027-01-01: Xing4.1-Flash 추가 / 오후: River-1-Base 추가
+- 2027-01-02: Ajax-9B, sci-llm-jp-4-8b-thinking 추가
