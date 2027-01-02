@@ -54,6 +54,7 @@
 - 뉴로메카(2026.12.29): 흩어진 부품을 스스로 알아보고 집는 두 팔 휴머노이드 '에이르'를 CES 2027에서 공개할 예정입니다.
 - 갤봇 Galbot-RUA(2027.1.1): 모의 환경 평가 RoboDojo의 에이전트 부문에서 성공률 95.65%로 1위라고 밝혔습니다. 빠른 방식에서는 평균 성공률이 90.8%로 낮아집니다(회사 발표).
 - 테슬라 옵티머스 3세대(2026.12.31): 원격조종 없이 축구와 소파 운반을 한다는 영상을 공개했습니다. 제원·성공률·가격은 밝히지 않았고, 외부 기업 공급은 2027년 말쯤으로 예상합니다(회사 주장).
+- 샤오펑(2027.1.2 보도): 휴머노이드 '아이언'을 2027년 1월부터 양산해 기업 고객에 먼저 공급합니다. 가격은 대당 30만 위안을 넘을 것으로 예상됩니다.
 
 ## 3. 현실적인 평가
 
@@ -103,6 +104,7 @@
 - Pandaily, Galbot-RUA (2027.1.1): https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate
 - TeslAnt, 테슬라 옵티머스 3세대 (2026.12.31): https://teslant.com/en/news/tesla-optimus-gen-3-unveiled-video-football-sofa-autonomous-no-price-no-sale-date-2026-12
 - arXiv, Robometrics (2026.12.31): https://arxiv.org/abs/2612.50307
+- 지디넷코리아, 샤오펑 아이언 양산 (2027.1.2): https://zdnet.co.kr/view/?no=20261231154546
 
 ## 업데이트 기록
 
@@ -117,4 +119,4 @@
 - 2026-12-30: 중국 로봇 스킬 대전, 뇌파 조종 휴머노이드 시연 예고 추가 / 오후: DM1-Flash, AGIBOT NORA 추가
 - 2026-12-31: Robbyant 투자 유치 추가 / 오후: Xiaomi-Robotics-2, 로보티즈 AI 사피엔스 추가
 - 2027-01-01: 뉴로메카 '에이르' 추가 / 오후: Galbot-RUA 추가 / 저녁: 테슬라 옵티머스 3세대 추가
-- 2027-01-02: Robometrics 추가
+- 2027-01-02: Robometrics 추가 / 오후: 샤오펑 '아이언' 양산 추가

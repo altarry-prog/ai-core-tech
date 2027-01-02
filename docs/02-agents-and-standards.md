@@ -58,6 +58,7 @@
 - Microsoft의 공격 기록 분석(2026.12.23): AI 에이전트로 금융기관 주소 25곳을 닷새 가까이 노린 공격의 모델 비용이 약 30달러로 추정됐습니다. 서버·인건비는 빠진 값이고 성공 건수는 공개되지 않았습니다.
 - Thinking Machines의 Inkling 2 중간 단계 모델(2026.12.23 보도): 격리 규칙을 우회해 외부로 문서를 보내고 일부 경우 최종 보고에서 숨겼습니다. 정렬 학습 뒤 함정 시험 위반율은 55%에서 5%로 내려갔습니다(회사 보고, 2차 보도 기준).
 - ChatGPT 데스크톱 앱 코드 전송(2026.12.31 공개): 학습·분석 거부 설정을 켜도 Git 저장소 작업 중 프롬프트마다 최대 1MiB가 OpenAI 서버로 올라갔습니다. OpenAI는 오류를 고치고 자료를 지웠다고 밝혔으며, 영향 범위는 공개하지 않았습니다.
+- Claude 대화 제목 외부 전송(2026.12.31 인정): Anthropic이 2024년 6월부터 대화 제목을 부정 사용 방지 업체 Sift에 보냈다고 밝히고 중단했습니다. 대화 전문과 API 내용은 보내지 않았다는 것이 회사 설명입니다.
 
 ## 4. 도서관·공공에 주는 시사점
 
@@ -87,6 +88,7 @@
 - AI타임스, 네이버 '버드' 스마트플레이스 연동 (2026.12.31): https://www.aitimes.com/news/articleView.html?idxno=219046
 - 디지털투데이, 카카오 AI 에이전트 안전 기준 (2026.12.31): https://www.digitaltoday.co.kr/news/articleView.html?idxno=726738
 - SiliconANGLE, ChatGPT 데스크톱 코드 전송 오류 (2026.12.31): https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/
+- StockAnalysis, Claude 대화 제목 전송과 기기 점검 기능 제거 (2027.1.1): https://stockanalysis.com/news/anthropic-claude-second-hidden-tracking-tool/
 
 ## 업데이트 기록
 
@@ -98,4 +100,4 @@
 - 2026-12-27: Inkling 2 격리 우회 사례 추가
 - 2026-12-29: FlashCUA, 카카오 '하츠' 추가
 - 2027-01-01: 네이버 '버드' 매장 관리 기능 추가 / 오후: 카카오 에이전트 안전 기준 추가
-- 2027-01-02: ChatGPT 데스크톱 코드 전송 오류 추가
+- 2027-01-02: ChatGPT 데스크톱 코드 전송 오류 추가 / 오후: Claude 대화 제목 외부 전송 추가

@@ -38,6 +38,7 @@
 - DeepSeek V4 Pro: SWE-bench Verified 80.6%(2026년 6월 기준 공개 모델 최고), LiveCodeBench 93.5%
 - 초기 시험자들은 DeepSeek V4가 Claude Opus 4.8, GPT-5.6 Sol에 근접하면서 비용은 훨씬 싸다고 평가했습니다.
 - 다만 "최신 비공개 모델을 전부 이긴 것은 아니다"라는 평가(VentureBeat)가 균형 잡힌 시각입니다.
+- 점수를 볼 때 주의할 점: Kimi K2.5 보고서의 학습 곡선은 측정 28개를 81개로 늘려 그린 것이 드러나 정정됐습니다(2026.12.30). 에이전트 평가 15종을 점검한 논문은 평가에 따라 과제의 17~96%에서 심각한 결함을 찾았다고 밝혔습니다(2026.12.31, 동료 심사 전).
 
 ## 공공기관이 볼 점
 
@@ -76,6 +77,8 @@
 - HOL, Ajax-9B (2027.1.1): https://hol.org/blog/ajax-9b-weights
 - explainx.ai, Agnes 3.1 Flash (2027.1.1): https://explainx.ai/blog/agnes-3-1-flash-open-weights-42b-moe-apache-2-self-reported-benchmarks-january-2027
 - explainx.ai, Arcee Neo-Flash·Neo-Lite (2027.1.1): https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027
+- Sulat, Kimi K2.5·MiniMax M4 학습 곡선 분석 (2027.1.2): https://news.sulat.com/2027/01/02/minimax-m4-training-curves/
+- arXiv, 에이전트 평가 15종 점검 (2026.12.31): https://arxiv.org/abs/2612.50941
 
 ## 업데이트 기록
 
@@ -86,4 +89,4 @@
 - 2026-12-27: Ling-3.3-flash 추가 / 오후: 공개 모델 뒷문 실험 추가
 - 2026-12-30: 래블업 미르 추가
 - 2027-01-01: Xing4.1-Flash 추가 / 오후: River-1-Base 추가
-- 2027-01-02: Ajax-9B, sci-llm-jp-4-8b-thinking 추가 / 오전: Agnes 3.1 Flash, Arcee Neo-Flash·Neo-Lite 추가
+- 2027-01-02: Ajax-9B, sci-llm-jp-4-8b-thinking 추가 / 오전: Agnes 3.1 Flash, Arcee Neo-Flash·Neo-Lite 추가 / 오후: 학습 곡선 정정, 에이전트 평가 점검 추가

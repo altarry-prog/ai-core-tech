@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-02** [지표] [Moonshot, Kimi K2.5 보고서의 학습 곡선 정정 — 실제 측정 28개가 81개로 그려져](https://news.sulat.com/2027/01/02/minimax-m4-training-curves/)
+- **2027-01-02** [로봇] [샤오펑, 휴머노이드 '아이언' 2027년 1월 양산 시작 — 가격은 대당 30만 위안 넘을 듯](https://zdnet.co.kr/view/?no=20261231154546)
+- **2027-01-01** [모델] [Anthropic, Claude 대화 제목을 외부 업체에 잘못 보낸 사실 인정 — 두 번째 기기 점검 기능도 제거](https://stockanalysis.com/news/anthropic-claude-second-hidden-tracking-tool/)
 - **2027-01-01** [오픈모델] [Arcee AI, 공개 기본 모델 Neo-Flash·Neo-Lite 공개 — 4,260억 매개변수 중 한 번에 70억만 사용](https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027)
 - **2027-01-01** [모델] [Apodex, 과학 연구용 모델 'Apodex Flash 1.0' 출시 — 2,000억 매개변수, 100만 토큰당 입력 0.15달러](https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html)
 - **2027-01-01** [로봇] [중국 갤봇, 로봇 에이전트 'Galbot-RUA'가 RoboDojo 평가 1위라고 발표 — 성공률 95.65%](https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate)
+- **2026-12-31** [지표] [에이전트 평가 15종 점검 논문 — 평가에 따라 과제의 17~96%에서 심각한 결함](https://arxiv.org/abs/2612.50941)
 - **2026-12-31** [오픈모델] [Agnes AI, 이미지·영상도 읽는 공개 모델 Agnes 3.1 Flash 공개 — 약 420억 매개변수, Apache 2.0](https://explainx.ai/blog/agnes-3-1-flash-open-weights-42b-moe-apache-2-self-reported-benchmarks-january-2027)
 - **2026-12-31** [에이전트] [ChatGPT 데스크톱 앱, 수집 거부를 켜도 작업 중인 코드를 OpenAI 서버로 전송 — OpenAI 인정 뒤 수정](https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/)
 - **2026-12-31** [모델] [Microsoft, 보안 취약점 찾기 모델 MAI Cyber 2 Flash 출시 — 성공률 85.14%, GPT-6 Cyber보다 낮지만 비용은 약 11%](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/)
-- **2026-12-31** [모델] [Google, Gemini 3.8·3.6 Flash API 가격 2027년 1월 1일부터 두 배로 — 입력 1.50달러, 출력 7.50달러](https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027)
-- **2026-12-31** [지표] [휴머노이드의 '사람다운 능력'을 재는 시험 Robometrics 공개 — 최상위 모델도 54.0%](https://arxiv.org/abs/2612.50307)
-- **2026-12-31** [오픈모델] [퓨디파이, 개인 PC용 에이전트 모델 Ajax-9B 가중치 공개 — 약 94억 매개변수, Apache 2.0](https://hol.org/blog/ajax-9b-weights)
-- **2026-12-31** [로봇] [테슬라, 휴머노이드 '옵티머스 3세대' 영상 공개 — 원격조종 없이 축구·소파 운반 주장, 가격·판매일은 미정](https://teslant.com/en/news/tesla-optimus-gen-3-unveiled-video-football-sofa-autonomous-no-price-no-sale-date-2026-12)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
