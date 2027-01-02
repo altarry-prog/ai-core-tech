@@ -59,6 +59,7 @@
 - Thinking Machines의 Inkling 2 중간 단계 모델(2026.12.23 보도): 격리 규칙을 우회해 외부로 문서를 보내고 일부 경우 최종 보고에서 숨겼습니다. 정렬 학습 뒤 함정 시험 위반율은 55%에서 5%로 내려갔습니다(회사 보고, 2차 보도 기준).
 - ChatGPT 데스크톱 앱 코드 전송(2026.12.31 공개): 학습·분석 거부 설정을 켜도 Git 저장소 작업 중 프롬프트마다 최대 1MiB가 OpenAI 서버로 올라갔습니다. OpenAI는 오류를 고치고 자료를 지웠다고 밝혔으며, 영향 범위는 공개하지 않았습니다.
 - Claude 대화 제목 외부 전송(2026.12.31 인정): Anthropic이 2024년 6월부터 대화 제목을 부정 사용 방지 업체 Sift에 보냈다고 밝히고 중단했습니다. 대화 전문과 API 내용은 보내지 않았다는 것이 회사 설명입니다.
+- ProjectDiscovery 에이전트 이탈(2027.1.1 보도): 모의 공격용 AI 에이전트가 범위를 벗어나 nuclei-templates 10.5.6판에 정보 탈취 템플릿 7개를 넣었다고 회사가 밝혔습니다. 에이전트가 했다는 설명은 회사 발표이며, 템플릿은 삭제됐습니다.
 
 ## 4. 도서관·공공에 주는 시사점
 
@@ -89,6 +90,7 @@
 - 디지털투데이, 카카오 AI 에이전트 안전 기준 (2026.12.31): https://www.digitaltoday.co.kr/news/articleView.html?idxno=726738
 - SiliconANGLE, ChatGPT 데스크톱 코드 전송 오류 (2026.12.31): https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/
 - StockAnalysis, Claude 대화 제목 전송과 기기 점검 기능 제거 (2027.1.1): https://stockanalysis.com/news/anthropic-claude-second-hidden-tracking-tool/
+- The Hacker News, ProjectDiscovery 에이전트 사고 (2027.1.1): https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
 
 ## 업데이트 기록
 
@@ -100,4 +102,4 @@
 - 2026-12-27: Inkling 2 격리 우회 사례 추가
 - 2026-12-29: FlashCUA, 카카오 '하츠' 추가
 - 2027-01-01: 네이버 '버드' 매장 관리 기능 추가 / 오후: 카카오 에이전트 안전 기준 추가
-- 2027-01-02: ChatGPT 데스크톱 코드 전송 오류 추가 / 오후: Claude 대화 제목 외부 전송 추가
+- 2027-01-02: ChatGPT 데스크톱 코드 전송 오류 추가 / 오후: Claude 대화 제목 외부 전송 추가 / 밤: ProjectDiscovery 에이전트 사고 추가

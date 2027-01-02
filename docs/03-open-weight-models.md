@@ -28,6 +28,7 @@
 | sci-llm-jp-4-8b-thinking | 일본 국립정보학연구소 | 2026.12.28 | 학술 분야 특화, 일본어·영어 지원, 외부 도구 사용. 라이선스는 내려받기 전에 확인 필요 |
 | Ajax-9B | 퓨디파이(개인) | 2026.12.31 | 약 94억 매개변수, 약 26만 토큰, Apache 2.0. Qwen 3.5 9B를 에이전트용으로 추가 학습. 거절 기능을 없앴고 안전성 검증 없음 |
 | Agnes 3.1 Flash | Agnes AI | 2026.12.31 | 약 420억 매개변수(활성 44억), 약 105만 토큰, 이미지·영상 입력, Apache 2.0. 가중치용 그래픽 메모리 약 84GB |
+| Agnes 3.1 Pro | Agnes AI | 2026.12.31 | 언어 모델 약 1,470억 매개변수(활성 83억), 100만 토큰 설정, 이미지·영상 입력. GPU 메모리 약 345GB. Qwen 커뮤니티 라이선스로 보도돼 사용 전 확인 필요 |
 | Neo-Flash-Base / Neo-Lite-Base | Arcee AI | 2027.1.1 | Flash: 4,260억 매개변수(활성 약 70억, 반복 포함 약 132억), 가운데 24개 층을 세 번 반복. Lite: 2,060억(활성 약 41억). 대화용 학습 전 기본 모델. Flash는 OpenMDW 1.1 라이선스 |
 
 - 2026년 상반기 Meta는 공개형 Llama 출시를 사실상 멈추고 비공개 프런티어 모델에 집중했다가, 8월 Muse Glimmer를 공개 모델로 냈습니다.
@@ -76,6 +77,8 @@
 - NII LLMC, sci-llm-jp-4-8b-thinking (2026.12.28): https://llmc.nii.ac.jp/topics/20261228/
 - HOL, Ajax-9B (2027.1.1): https://hol.org/blog/ajax-9b-weights
 - explainx.ai, Agnes 3.1 Flash (2027.1.1): https://explainx.ai/blog/agnes-3-1-flash-open-weights-42b-moe-apache-2-self-reported-benchmarks-january-2027
+- Let's Data Science, Agnes 3.1 Pro (2027.1.1): https://letsdatascience.com/news/agnes-ai-releases-open-weight-agnes-31-pro-with-1m-context-098b95bb
+- Pasquale Pillitteri, Agnes 3.1 라이선스 분석 (2026.12.31): https://pasqualepillitteri.it/en/news/50990/agnes-3-1-pro-flash-open-weights
 - explainx.ai, Arcee Neo-Flash·Neo-Lite (2027.1.1): https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027
 - Sulat, Kimi K2.5·MiniMax M4 학습 곡선 분석 (2027.1.2): https://news.sulat.com/2027/01/02/minimax-m4-training-curves/
 - arXiv, 에이전트 평가 15종 점검 (2026.12.31): https://arxiv.org/abs/2612.50941
@@ -89,4 +92,4 @@
 - 2026-12-27: Ling-3.3-flash 추가 / 오후: 공개 모델 뒷문 실험 추가
 - 2026-12-30: 래블업 미르 추가
 - 2027-01-01: Xing4.1-Flash 추가 / 오후: River-1-Base 추가
-- 2027-01-02: Ajax-9B, sci-llm-jp-4-8b-thinking 추가 / 오전: Agnes 3.1 Flash, Arcee Neo-Flash·Neo-Lite 추가 / 오후: 학습 곡선 정정, 에이전트 평가 점검 추가
+- 2027-01-02: Ajax-9B, sci-llm-jp-4-8b-thinking 추가 / 오전: Agnes 3.1 Flash, Arcee Neo-Flash·Neo-Lite 추가 / 오후: 학습 곡선 정정, 에이전트 평가 점검 추가 / 밤: Agnes 3.1 Pro 추가
