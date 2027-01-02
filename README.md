@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [오픈모델] [Arcee AI, 공개 기본 모델 Neo-Flash·Neo-Lite 공개 — 4,260억 매개변수 중 한 번에 70억만 사용](https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027)
 - **2027-01-01** [모델] [Apodex, 과학 연구용 모델 'Apodex Flash 1.0' 출시 — 2,000억 매개변수, 100만 토큰당 입력 0.15달러](https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html)
 - **2027-01-01** [로봇] [중국 갤봇, 로봇 에이전트 'Galbot-RUA'가 RoboDojo 평가 1위라고 발표 — 성공률 95.65%](https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate)
+- **2026-12-31** [오픈모델] [Agnes AI, 이미지·영상도 읽는 공개 모델 Agnes 3.1 Flash 공개 — 약 420억 매개변수, Apache 2.0](https://explainx.ai/blog/agnes-3-1-flash-open-weights-42b-moe-apache-2-self-reported-benchmarks-january-2027)
+- **2026-12-31** [에이전트] [ChatGPT 데스크톱 앱, 수집 거부를 켜도 작업 중인 코드를 OpenAI 서버로 전송 — OpenAI 인정 뒤 수정](https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/)
+- **2026-12-31** [모델] [Microsoft, 보안 취약점 찾기 모델 MAI Cyber 2 Flash 출시 — 성공률 85.14%, GPT-6 Cyber보다 낮지만 비용은 약 11%](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/)
 - **2026-12-31** [모델] [Google, Gemini 3.8·3.6 Flash API 가격 2027년 1월 1일부터 두 배로 — 입력 1.50달러, 출력 7.50달러](https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027)
 - **2026-12-31** [지표] [휴머노이드의 '사람다운 능력'을 재는 시험 Robometrics 공개 — 최상위 모델도 54.0%](https://arxiv.org/abs/2612.50307)
 - **2026-12-31** [오픈모델] [퓨디파이, 개인 PC용 에이전트 모델 Ajax-9B 가중치 공개 — 약 94억 매개변수, Apache 2.0](https://hol.org/blog/ajax-9b-weights)
 - **2026-12-31** [로봇] [테슬라, 휴머노이드 '옵티머스 3세대' 영상 공개 — 원격조종 없이 축구·소파 운반 주장, 가격·판매일은 미정](https://teslant.com/en/news/tesla-optimus-gen-3-unveiled-video-football-sofa-autonomous-no-price-no-sale-date-2026-12)
-- **2026-12-31** [에이전트] [카카오, AI 에이전트 안전 기준 강화 — 결제·계약·데이터 삭제는 사람이 먼저 승인](https://www.digitaltoday.co.kr/news/articleView.html?idxno=726738)
-- **2026-12-31** [오픈모델] [River AI, 2조 6,615억 매개변수 공개 모델 River-1-Base 공개 — 4명이 약 60일 만에 개발](https://river.ai/river-1-base)
-- **2026-12-31** [모델] [SpaceX(옛 xAI), Grok 5 비공개 베타 시작 — 지능 지수 60으로 최상위권 진입, 1위는 아님](https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta)
-- **2026-12-31** [에이전트] [네이버, AI 비서 '버드'에 매장 관리 기능 연결 — 대화로 쿠폰 발급·리뷰 답글·매출 확인](https://www.aitimes.com/news/articleView.html?idxno=219046)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
